@@ -1,0 +1,4349 @@
+{
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.6",
+  "serialNumber": "urn:uuid:f1c8b45d-e214-4b65-8960-b80b452e78c0",
+  "version": 1,
+  "metadata": {
+    "timestamp": "2026-11-30T19:09:32Z",
+    "tools": {
+      "components": [
+        {
+          "type": "application",
+          "name": "esp-idf-sbom",
+          "version": "1.5.0",
+          "supplier": {
+            "name": "Espressif Systems (Shanghai) CO LTD",
+            "url": [
+              "https://www.espressif.com"
+            ]
+          },
+          "purl": "pkg:pypi/esp-idf-sbom@1.5.0",
+          "licenses": [
+            {
+              "license": {
+                "id": "Apache-2.0"
+              }
+            }
+          ],
+          "externalReferences": [
+            {
+              "type": "vcs",
+              "url": "https://github.com/espressif/esp-idf-sbom"
+            },
+            {
+              "type": "distribution",
+              "url": "https://pypi.org/project/esp-idf-sbom/"
+            }
+          ]
+        }
+      ]
+    },
+    "component": {
+      "type": "application",
+      "bom-ref": "PROJECT-button-app",
+      "name": "project-button-app",
+      "version": "c829c6d",
+      "licenses": [
+        {
+          "expression": "Apache-2.0 AND BUSL-1.1 AND MIT",
+          "acknowledgement": "declared"
+        }
+      ]
+    }
+  },
+  "components": [
+    {
+      "type": "framework",
+      "bom-ref": "FRAMEWORK-esp-idf",
+      "name": "esp-idf",
+      "version": "6.0.0",
+      "supplier": {
+        "name": "Espressif Systems (Shanghai) CO LTD"
+      },
+      "description": "Espressif IoT Development Framework -- the official development framework for Espressif Systems' chips.",
+      "licenses": [
+        {
+          "expression": "Apache-2.0",
+          "acknowledgement": "declared"
+        }
+      ],
+      "cpe": "cpe:2.3:a:espressif:esp-idf:6.0.0:*:*:*:*:*:*:*",
+      "purl": "pkg:github/espressif/esp-idf@662a3be354759d9487bf4b1a629fadb766cb1800",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/espressif/esp-idf.git@662a3be354759d9487bf4b1a629fadb766cb1800"
+        }
+      ],
+      "evidence": {
+        "identity": [
+          {
+            "field": "cpe",
+            "concludedValue": "cpe:2.3:h:espressif:esp32:-:*:*:*:*:*:*:*"
+          },
+          {
+            "field": "cpe",
+            "concludedValue": "cpe:2.3:o:espressif:esp32_firmware:6.0.0:*:*:*:*:*:*:*"
+          },
+          {
+            "field": "cpe",
+            "concludedValue": "cpe:2.3:o:espressif:esp32_firmware:-:*:*:*:*:*:*:*"
+          }
+        ]
+      }
+    },
+    {
+      "type": "application",
+      "bom-ref": "TOOLCHAIN-xtensa-esp-elf",
+      "name": "toolchain-xtensa-esp-elf",
+      "version": "esp-15.2.0_20251204",
+      "supplier": {
+        "name": "Espressif Systems (Shanghai) CO LTD"
+      },
+      "description": "Toolchain for 32-bit Xtensa based on GCC",
+      "purl": "pkg:github/espressif/crosstool-NG@esp-15.2.0_20251204",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "3d50f5cd5f173acfd524e07c1cd69bc99585731a415ca2e5bce879997fe602b8"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/espressif/crosstool-NG"
+        },
+        {
+          "type": "distribution",
+          "url": "https://github.com/espressif/crosstool-NG/releases/download/esp-15.2.0_20251204/xtensa-esp-elf-15.2.0_20251204-x86_64-linux-gnu.tar.xz"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "COMPONENT-app-trace",
+      "name": "component-app_trace",
+      "version": "v6.0",
+      "supplier": {
+        "name": "Espressif Systems (Shanghai) CO LTD"
+      },
+      "purl": "pkg:github/espressif/esp-idf@662a3be354759d9487bf4b1a629fadb766cb1800#components/app_trace",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/espressif/esp-idf.git@662a3be354759d9487bf4b1a629fadb766cb1800#components/app_trace"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "COMPONENT-app-update",
+      "name": "component-app_update",
+      "version": "v6.0",
+      "supplier": {
+        "name": "Espressif Systems (Shanghai) CO LTD"
+      },
+      "purl": "pkg:github/espressif/esp-idf@662a3be354759d9487bf4b1a629fadb766cb1800#components/app_update",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/espressif/esp-idf.git@662a3be354759d9487bf4b1a629fadb766cb1800#components/app_update"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "COMPONENT-bootloader",
+      "name": "component-bootloader",
+      "version": "v6.0",
+      "supplier": {
+        "name": "Espressif Systems (Shanghai) CO LTD"
+      },
+      "purl": "pkg:github/espressif/esp-idf@662a3be354759d9487bf4b1a629fadb766cb1800#components/bootloader",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/espressif/esp-idf.git@662a3be354759d9487bf4b1a629fadb766cb1800#components/bootloader"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "SUBMODULE-bootloader-subproject-components-micro-ecc-micro-ecc",
+      "name": "micro-ecc",
+      "version": "1.1",
+      "supplier": {
+        "name": "Ken MacKay"
+      },
+      "description": "A small and fast ECDH and ECDSA implementation for 8-bit, 32-bit, and 64-bit processors",
+      "cpe": "cpe:2.3:a:micro-ecc_project:micro-ecc:1.1:*:*:*:*:*:*:*",
+      "purl": "pkg:github/kmackay/micro-ecc@24c60e243580c7868f4334a1ba3123481fe1aa48",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/kmackay/micro-ecc.git@24c60e243580c7868f4334a1ba3123481fe1aa48"
+        },
+        {
+          "type": "distribution",
+          "url": "https://github.com/kmackay/micro-ecc"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "COMPONENT-bootloader-support",
+      "name": "component-bootloader_support",
+      "version": "v6.0",
+      "supplier": {
+        "name": "Espressif Systems (Shanghai) CO LTD"
+      },
+      "purl": "pkg:github/espressif/esp-idf@662a3be354759d9487bf4b1a629fadb766cb1800#components/bootloader_support",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/espressif/esp-idf.git@662a3be354759d9487bf4b1a629fadb766cb1800#components/bootloader_support"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "COMPONENT-bt",
+      "name": "component-bt",
+      "version": "v6.0",
+      "supplier": {
+        "name": "Espressif Systems (Shanghai) CO LTD"
+      },
+      "purl": "pkg:github/espressif/esp-idf@662a3be354759d9487bf4b1a629fadb766cb1800#components/bt",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/espressif/esp-idf.git@662a3be354759d9487bf4b1a629fadb766cb1800#components/bt"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "SUBMODULE-bt-controller-lib-esp32",
+      "name": "submodule-bt-controller/lib_esp32",
+      "version": "v6.0",
+      "supplier": {
+        "name": "Espressif Systems (Shanghai) CO LTD"
+      },
+      "purl": "pkg:github/espressif/esp32-bt-lib@1359f195ed834130739f0130322e1a1cd5464a11",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/espressif/esp32-bt-lib.git@1359f195ed834130739f0130322e1a1cd5464a11"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "SUBMODULE-bt-controller-lib-esp32c2-esp32c2-bt-lib",
+      "name": "submodule-bt-controller/lib_esp32c2/esp32c2-bt-lib",
+      "version": "v6.0",
+      "supplier": {
+        "name": "Espressif Systems (Shanghai) CO LTD"
+      },
+      "purl": "pkg:github/espressif/esp32c2-bt-lib@6db3a4abe6f2f9ec60067a61732c8ef32557e821",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/espressif/esp32c2-bt-lib.git@6db3a4abe6f2f9ec60067a61732c8ef32557e821"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "SUBMODULE-bt-controller-lib-esp32c3-family",
+      "name": "submodule-bt-controller/lib_esp32c3_family",
+      "version": "v6.0",
+      "supplier": {
+        "name": "Espressif Systems (Shanghai) CO LTD"
+      },
+      "purl": "pkg:github/espressif/esp32c3-bt-lib@16cda80aab0a008093592b7e304c77dcb3ac9ea4",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/espressif/esp32c3-bt-lib.git@16cda80aab0a008093592b7e304c77dcb3ac9ea4"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "SUBMODULE-bt-controller-lib-esp32c5-esp32c5-bt-lib",
+      "name": "submodule-bt-controller/lib_esp32c5/esp32c5-bt-lib",
+      "version": "v6.0",
+      "supplier": {
+        "name": "Espressif Systems (Shanghai) CO LTD"
+      },
+      "purl": "pkg:github/espressif/esp32c5-bt-lib@bbff15b4d8cecad7c9e44b84bc32efc80cb3c6b2",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/espressif/esp32c5-bt-lib.git@bbff15b4d8cecad7c9e44b84bc32efc80cb3c6b2"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "SUBMODULE-bt-controller-lib-esp32c6-esp32c6-bt-lib",
+      "name": "submodule-bt-controller/lib_esp32c6/esp32c6-bt-lib",
+      "version": "v6.0",
+      "supplier": {
+        "name": "Espressif Systems (Shanghai) CO LTD"
+      },
+      "purl": "pkg:github/espressif/esp32c6-bt-lib@d8b5341796e19d39aaa011dcdc3b71ca6f9450f0",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/espressif/esp32c6-bt-lib.git@d8b5341796e19d39aaa011dcdc3b71ca6f9450f0"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "SUBMODULE-bt-controller-lib-esp32h2-esp32h2-bt-lib",
+      "name": "submodule-bt-controller/lib_esp32h2/esp32h2-bt-lib",
+      "version": "v6.0",
+      "supplier": {
+        "name": "Espressif Systems (Shanghai) CO LTD"
+      },
+      "purl": "pkg:github/espressif/esp32h2-bt-lib@27ca7c0a074804c382409d01f86f5f46b4382bca",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/espressif/esp32h2-bt-lib.git@27ca7c0a074804c382409d01f86f5f46b4382bca"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "SUBMODULE-bt-esp-ble-mesh-lib-lib",
+      "name": "submodule-bt-esp_ble_mesh/lib/lib",
+      "version": "v6.0",
+      "supplier": {
+        "name": "Espressif Systems (Shanghai) CO LTD"
+      },
+      "purl": "pkg:github/espressif/esp-ble-mesh-lib@e44762384ed104a0ebc78f134eeba5f3ab648ddc",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/espressif/esp-ble-mesh-lib.git@e44762384ed104a0ebc78f134eeba5f3ab648ddc"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "SUBMODULE-bt-host-nimble-nimble",
+      "name": "Apache Mynewt Nimble",
+      "version": "1.6.0",
+      "supplier": {
+        "name": "Espressif Systems (Shanghai) CO LTD"
+      },
+      "publisher": "The Apache Software Foundation",
+      "description": "An open-source Bluetooth 5.1 stack with additional features and patches from Espressif.",
+      "purl": "pkg:github/espressif/esp-nimble@20ddbe4a0d2c9f45277c3f68defe15c136d1152a",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/espressif/esp-nimble.git@20ddbe4a0d2c9f45277c3f68defe15c136d1152a"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "COMPONENT-cmock",
+      "name": "component-cmock",
+      "version": "v6.0",
+      "supplier": {
+        "name": "Espressif Systems (Shanghai) CO LTD"
+      },
+      "purl": "pkg:github/espressif/esp-idf@662a3be354759d9487bf4b1a629fadb766cb1800#components/cmock",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/espressif/esp-idf.git@662a3be354759d9487bf4b1a629fadb766cb1800#components/cmock"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "SUBMODULE-cmock-CMock",
+      "name": "submodule-cmock-CMock",
+      "version": "v2.5.2-2-geeecc49ce8af",
+      "supplier": {
+        "name": "ThrowTheSwitch community <http://www.throwtheswitch.org>"
+      },
+      "description": "CMock - Mock/stub generator for C",
+      "purl": "pkg:github/ThrowTheSwitch/CMock@eeecc49ce8af123cf8ad40efdb9673e37b56230f",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/ThrowTheSwitch/CMock.git@eeecc49ce8af123cf8ad40efdb9673e37b56230f"
+        },
+        {
+          "type": "distribution",
+          "url": "https://github.com/ThrowTheSwitch/CMock"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "SUBMODULE-cmock-CMock-vendor-c-exception",
+      "name": "submodule-cmock-CMock-vendor/c_exception",
+      "version": "v6.0",
+      "supplier": {
+        "name": "Espressif Systems (Shanghai) CO LTD"
+      },
+      "purl": "pkg:github/throwtheswitch/cexception@71b47be7c950f1bf5f7e5303779fa99a16224bb6",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/throwtheswitch/cexception.git@71b47be7c950f1bf5f7e5303779fa99a16224bb6"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "SUBMODULE-cmock-CMock-vendor-unity",
+      "name": "submodule-cmock-CMock-vendor/unity",
+      "version": "v6.0",
+      "supplier": {
+        "name": "Espressif Systems (Shanghai) CO LTD"
+      },
+      "purl": "pkg:github/throwtheswitch/unity@cf949f45ca6d172a177b00da21310607b97bc7a7",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/throwtheswitch/unity.git@cf949f45ca6d172a177b00da21310607b97bc7a7"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "COMPONENT-console",
+      "name": "component-console",
+      "version": "v6.0",
+      "supplier": {
+        "name": "Espressif Systems (Shanghai) CO LTD"
+      },
+      "purl": "pkg:github/espressif/esp-idf@662a3be354759d9487bf4b1a629fadb766cb1800#components/console",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/espressif/esp-idf.git@662a3be354759d9487bf4b1a629fadb766cb1800#components/console"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "SUBPACKAGE-console-argtable3",
+      "name": "argtable3",
+      "version": "3.2.2",
+      "supplier": {
+        "name": "Espressif Systems (Shanghai) CO LTD"
+      },
+      "publisher": "Argtable.org and individual contributors",
+      "description": "An open source ANSI C library that parses GNU-style command-line options.",
+      "purl": "pkg:github/espressif/esp-idf@662a3be354759d9487bf4b1a629fadb766cb1800#components/console/argtable3",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/espressif/esp-idf.git@662a3be354759d9487bf4b1a629fadb766cb1800#components/console/argtable3"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "COMPONENT-cxx",
+      "name": "component-cxx",
+      "version": "v6.0",
+      "supplier": {
+        "name": "Espressif Systems (Shanghai) CO LTD"
+      },
+      "purl": "pkg:github/espressif/esp-idf@662a3be354759d9487bf4b1a629fadb766cb1800#components/cxx",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/espressif/esp-idf.git@662a3be354759d9487bf4b1a629fadb766cb1800#components/cxx"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "COMPONENT-driver",
+      "name": "component-driver",
+      "version": "v6.0",
+      "supplier": {
+        "name": "Espressif Systems (Shanghai) CO LTD"
+      },
+      "purl": "pkg:github/espressif/esp-idf@662a3be354759d9487bf4b1a629fadb766cb1800#components/driver",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/espressif/esp-idf.git@662a3be354759d9487bf4b1a629fadb766cb1800#components/driver"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "COMPONENT-efuse",
+      "name": "component-efuse",
+      "version": "v6.0",
+      "supplier": {
+        "name": "Espressif Systems (Shanghai) CO LTD"
+      },
+      "purl": "pkg:github/espressif/esp-idf@662a3be354759d9487bf4b1a629fadb766cb1800#components/efuse",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/espressif/esp-idf.git@662a3be354759d9487bf4b1a629fadb766cb1800#components/efuse"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "COMPONENT-esp-tls",
+      "name": "component-esp-tls",
+      "version": "v6.0",
+      "supplier": {
+        "name": "Espressif Systems (Shanghai) CO LTD"
+      },
+      "purl": "pkg:github/espressif/esp-idf@662a3be354759d9487bf4b1a629fadb766cb1800#components/esp-tls",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/espressif/esp-idf.git@662a3be354759d9487bf4b1a629fadb766cb1800#components/esp-tls"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "COMPONENT-esp-adc",
+      "name": "component-esp_adc",
+      "version": "v6.0",
+      "supplier": {
+        "name": "Espressif Systems (Shanghai) CO LTD"
+      },
+      "purl": "pkg:github/espressif/esp-idf@662a3be354759d9487bf4b1a629fadb766cb1800#components/esp_adc",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/espressif/esp-idf.git@662a3be354759d9487bf4b1a629fadb766cb1800#components/esp_adc"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "COMPONENT-esp-app-format",
+      "name": "component-esp_app_format",
+      "version": "v6.0",
+      "supplier": {
+        "name": "Espressif Systems (Shanghai) CO LTD"
+      },
+      "purl": "pkg:github/espressif/esp-idf@662a3be354759d9487bf4b1a629fadb766cb1800#components/esp_app_format",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/espressif/esp-idf.git@662a3be354759d9487bf4b1a629fadb766cb1800#components/esp_app_format"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "COMPONENT-esp-blockdev",
+      "name": "component-esp_blockdev",
+      "version": "v6.0",
+      "supplier": {
+        "name": "Espressif Systems (Shanghai) CO LTD"
+      },
+      "purl": "pkg:github/espressif/esp-idf@662a3be354759d9487bf4b1a629fadb766cb1800#components/esp_blockdev",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/espressif/esp-idf.git@662a3be354759d9487bf4b1a629fadb766cb1800#components/esp_blockdev"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "COMPONENT-esp-bootloader-format",
+      "name": "component-esp_bootloader_format",
+      "version": "v6.0",
+      "supplier": {
+        "name": "Espressif Systems (Shanghai) CO LTD"
+      },
+      "purl": "pkg:github/espressif/esp-idf@662a3be354759d9487bf4b1a629fadb766cb1800#components/esp_bootloader_format",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/espressif/esp-idf.git@662a3be354759d9487bf4b1a629fadb766cb1800#components/esp_bootloader_format"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "COMPONENT-esp-coex",
+      "name": "component-esp_coex",
+      "version": "v6.0",
+      "supplier": {
+        "name": "Espressif Systems (Shanghai) CO LTD"
+      },
+      "purl": "pkg:github/espressif/esp-idf@662a3be354759d9487bf4b1a629fadb766cb1800#components/esp_coex",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/espressif/esp-idf.git@662a3be354759d9487bf4b1a629fadb766cb1800#components/esp_coex"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "SUBMODULE-esp-coex-lib",
+      "name": "submodule-esp_coex-lib",
+      "version": "v6.0",
+      "supplier": {
+        "name": "Espressif Systems (Shanghai) CO LTD"
+      },
+      "purl": "pkg:github/espressif/esp-coex-lib@ee5cd79583c02f23e43e62931ffb55f5a4992d0f",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/espressif/esp-coex-lib.git@ee5cd79583c02f23e43e62931ffb55f5a4992d0f"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "COMPONENT-esp-common",
+      "name": "component-esp_common",
+      "version": "v6.0",
+      "supplier": {
+        "name": "Espressif Systems (Shanghai) CO LTD"
+      },
+      "purl": "pkg:github/espressif/esp-idf@662a3be354759d9487bf4b1a629fadb766cb1800#components/esp_common",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/espressif/esp-idf.git@662a3be354759d9487bf4b1a629fadb766cb1800#components/esp_common"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "COMPONENT-esp-driver-ana-cmpr",
+      "name": "component-esp_driver_ana_cmpr",
+      "version": "v6.0",
+      "supplier": {
+        "name": "Espressif Systems (Shanghai) CO LTD"
+      },
+      "purl": "pkg:github/espressif/esp-idf@662a3be354759d9487bf4b1a629fadb766cb1800#components/esp_driver_ana_cmpr",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/espressif/esp-idf.git@662a3be354759d9487bf4b1a629fadb766cb1800#components/esp_driver_ana_cmpr"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "COMPONENT-esp-driver-bitscrambler",
+      "name": "component-esp_driver_bitscrambler",
+      "version": "v6.0",
+      "supplier": {
+        "name": "Espressif Systems (Shanghai) CO LTD"
+      },
+      "purl": "pkg:github/espressif/esp-idf@662a3be354759d9487bf4b1a629fadb766cb1800#components/esp_driver_bitscrambler",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/espressif/esp-idf.git@662a3be354759d9487bf4b1a629fadb766cb1800#components/esp_driver_bitscrambler"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "COMPONENT-esp-driver-cam",
+      "name": "component-esp_driver_cam",
+      "version": "v6.0",
+      "supplier": {
+        "name": "Espressif Systems (Shanghai) CO LTD"
+      },
+      "purl": "pkg:github/espressif/esp-idf@662a3be354759d9487bf4b1a629fadb766cb1800#components/esp_driver_cam",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/espressif/esp-idf.git@662a3be354759d9487bf4b1a629fadb766cb1800#components/esp_driver_cam"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "COMPONENT-esp-driver-dac",
+      "name": "component-esp_driver_dac",
+      "version": "v6.0",
+      "supplier": {
+        "name": "Espressif Systems (Shanghai) CO LTD"
+      },
+      "purl": "pkg:github/espressif/esp-idf@662a3be354759d9487bf4b1a629fadb766cb1800#components/esp_driver_dac",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/espressif/esp-idf.git@662a3be354759d9487bf4b1a629fadb766cb1800#components/esp_driver_dac"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "COMPONENT-esp-driver-dma",
+      "name": "component-esp_driver_dma",
+      "version": "v6.0",
+      "supplier": {
+        "name": "Espressif Systems (Shanghai) CO LTD"
+      },
+      "purl": "pkg:github/espressif/esp-idf@662a3be354759d9487bf4b1a629fadb766cb1800#components/esp_driver_dma",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/espressif/esp-idf.git@662a3be354759d9487bf4b1a629fadb766cb1800#components/esp_driver_dma"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "COMPONENT-esp-driver-gpio",
+      "name": "component-esp_driver_gpio",
+      "version": "v6.0",
+      "supplier": {
+        "name": "Espressif Systems (Shanghai) CO LTD"
+      },
+      "purl": "pkg:github/espressif/esp-idf@662a3be354759d9487bf4b1a629fadb766cb1800#components/esp_driver_gpio",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/espressif/esp-idf.git@662a3be354759d9487bf4b1a629fadb766cb1800#components/esp_driver_gpio"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "COMPONENT-esp-driver-gptimer",
+      "name": "component-esp_driver_gptimer",
+      "version": "v6.0",
+      "supplier": {
+        "name": "Espressif Systems (Shanghai) CO LTD"
+      },
+      "purl": "pkg:github/espressif/esp-idf@662a3be354759d9487bf4b1a629fadb766cb1800#components/esp_driver_gptimer",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/espressif/esp-idf.git@662a3be354759d9487bf4b1a629fadb766cb1800#components/esp_driver_gptimer"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "COMPONENT-esp-driver-i2c",
+      "name": "component-esp_driver_i2c",
+      "version": "v6.0",
+      "supplier": {
+        "name": "Espressif Systems (Shanghai) CO LTD"
+      },
+      "purl": "pkg:github/espressif/esp-idf@662a3be354759d9487bf4b1a629fadb766cb1800#components/esp_driver_i2c",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/espressif/esp-idf.git@662a3be354759d9487bf4b1a629fadb766cb1800#components/esp_driver_i2c"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "COMPONENT-esp-driver-i2s",
+      "name": "component-esp_driver_i2s",
+      "version": "v6.0",
+      "supplier": {
+        "name": "Espressif Systems (Shanghai) CO LTD"
+      },
+      "purl": "pkg:github/espressif/esp-idf@662a3be354759d9487bf4b1a629fadb766cb1800#components/esp_driver_i2s",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/espressif/esp-idf.git@662a3be354759d9487bf4b1a629fadb766cb1800#components/esp_driver_i2s"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "COMPONENT-esp-driver-i3c",
+      "name": "component-esp_driver_i3c",
+      "version": "v6.0",
+      "supplier": {
+        "name": "Espressif Systems (Shanghai) CO LTD"
+      },
+      "purl": "pkg:github/espressif/esp-idf@662a3be354759d9487bf4b1a629fadb766cb1800#components/esp_driver_i3c",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/espressif/esp-idf.git@662a3be354759d9487bf4b1a629fadb766cb1800#components/esp_driver_i3c"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "COMPONENT-esp-driver-isp",
+      "name": "component-esp_driver_isp",
+      "version": "v6.0",
+      "supplier": {
+        "name": "Espressif Systems (Shanghai) CO LTD"
+      },
+      "purl": "pkg:github/espressif/esp-idf@662a3be354759d9487bf4b1a629fadb766cb1800#components/esp_driver_isp",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/espressif/esp-idf.git@662a3be354759d9487bf4b1a629fadb766cb1800#components/esp_driver_isp"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "COMPONENT-esp-driver-jpeg",
+      "name": "component-esp_driver_jpeg",
+      "version": "v6.0",
+      "supplier": {
+        "name": "Espressif Systems (Shanghai) CO LTD"
+      },
+      "purl": "pkg:github/espressif/esp-idf@662a3be354759d9487bf4b1a629fadb766cb1800#components/esp_driver_jpeg",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/espressif/esp-idf.git@662a3be354759d9487bf4b1a629fadb766cb1800#components/esp_driver_jpeg"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "COMPONENT-esp-driver-ledc",
+      "name": "component-esp_driver_ledc",
+      "version": "v6.0",
+      "supplier": {
+        "name": "Espressif Systems (Shanghai) CO LTD"
+      },
+      "purl": "pkg:github/espressif/esp-idf@662a3be354759d9487bf4b1a629fadb766cb1800#components/esp_driver_ledc",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/espressif/esp-idf.git@662a3be354759d9487bf4b1a629fadb766cb1800#components/esp_driver_ledc"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "COMPONENT-esp-driver-mcpwm",
+      "name": "component-esp_driver_mcpwm",
+      "version": "v6.0",
+      "supplier": {
+        "name": "Espressif Systems (Shanghai) CO LTD"
+      },
+      "purl": "pkg:github/espressif/esp-idf@662a3be354759d9487bf4b1a629fadb766cb1800#components/esp_driver_mcpwm",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/espressif/esp-idf.git@662a3be354759d9487bf4b1a629fadb766cb1800#components/esp_driver_mcpwm"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "COMPONENT-esp-driver-parlio",
+      "name": "component-esp_driver_parlio",
+      "version": "v6.0",
+      "supplier": {
+        "name": "Espressif Systems (Shanghai) CO LTD"
+      },
+      "purl": "pkg:github/espressif/esp-idf@662a3be354759d9487bf4b1a629fadb766cb1800#components/esp_driver_parlio",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/espressif/esp-idf.git@662a3be354759d9487bf4b1a629fadb766cb1800#components/esp_driver_parlio"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "COMPONENT-esp-driver-pcnt",
+      "name": "component-esp_driver_pcnt",
+      "version": "v6.0",
+      "supplier": {
+        "name": "Espressif Systems (Shanghai) CO LTD"
+      },
+      "purl": "pkg:github/espressif/esp-idf@662a3be354759d9487bf4b1a629fadb766cb1800#components/esp_driver_pcnt",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/espressif/esp-idf.git@662a3be354759d9487bf4b1a629fadb766cb1800#components/esp_driver_pcnt"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "COMPONENT-esp-driver-ppa",
+      "name": "component-esp_driver_ppa",
+      "version": "v6.0",
+      "supplier": {
+        "name": "Espressif Systems (Shanghai) CO LTD"
+      },
+      "purl": "pkg:github/espressif/esp-idf@662a3be354759d9487bf4b1a629fadb766cb1800#components/esp_driver_ppa",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/espressif/esp-idf.git@662a3be354759d9487bf4b1a629fadb766cb1800#components/esp_driver_ppa"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "COMPONENT-esp-driver-rmt",
+      "name": "component-esp_driver_rmt",
+      "version": "v6.0",
+      "supplier": {
+        "name": "Espressif Systems (Shanghai) CO LTD"
+      },
+      "purl": "pkg:github/espressif/esp-idf@662a3be354759d9487bf4b1a629fadb766cb1800#components/esp_driver_rmt",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/espressif/esp-idf.git@662a3be354759d9487bf4b1a629fadb766cb1800#components/esp_driver_rmt"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "COMPONENT-esp-driver-sd-intf",
+      "name": "component-esp_driver_sd_intf",
+      "version": "v6.0",
+      "supplier": {
+        "name": "Espressif Systems (Shanghai) CO LTD"
+      },
+      "purl": "pkg:github/espressif/esp-idf@662a3be354759d9487bf4b1a629fadb766cb1800#components/esp_driver_sd_intf",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/espressif/esp-idf.git@662a3be354759d9487bf4b1a629fadb766cb1800#components/esp_driver_sd_intf"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "COMPONENT-esp-driver-sdio",
+      "name": "component-esp_driver_sdio",
+      "version": "v6.0",
+      "supplier": {
+        "name": "Espressif Systems (Shanghai) CO LTD"
+      },
+      "purl": "pkg:github/espressif/esp-idf@662a3be354759d9487bf4b1a629fadb766cb1800#components/esp_driver_sdio",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/espressif/esp-idf.git@662a3be354759d9487bf4b1a629fadb766cb1800#components/esp_driver_sdio"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "COMPONENT-esp-driver-sdm",
+      "name": "component-esp_driver_sdm",
+      "version": "v6.0",
+      "supplier": {
+        "name": "Espressif Systems (Shanghai) CO LTD"
+      },
+      "purl": "pkg:github/espressif/esp-idf@662a3be354759d9487bf4b1a629fadb766cb1800#components/esp_driver_sdm",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/espressif/esp-idf.git@662a3be354759d9487bf4b1a629fadb766cb1800#components/esp_driver_sdm"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "COMPONENT-esp-driver-sdmmc",
+      "name": "component-esp_driver_sdmmc",
+      "version": "v6.0",
+      "supplier": {
+        "name": "Espressif Systems (Shanghai) CO LTD"
+      },
+      "purl": "pkg:github/espressif/esp-idf@662a3be354759d9487bf4b1a629fadb766cb1800#components/esp_driver_sdmmc",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/espressif/esp-idf.git@662a3be354759d9487bf4b1a629fadb766cb1800#components/esp_driver_sdmmc"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "COMPONENT-esp-driver-sdspi",
+      "name": "component-esp_driver_sdspi",
+      "version": "v6.0",
+      "supplier": {
+        "name": "Espressif Systems (Shanghai) CO LTD"
+      },
+      "purl": "pkg:github/espressif/esp-idf@662a3be354759d9487bf4b1a629fadb766cb1800#components/esp_driver_sdspi",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/espressif/esp-idf.git@662a3be354759d9487bf4b1a629fadb766cb1800#components/esp_driver_sdspi"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "COMPONENT-esp-driver-spi",
+      "name": "component-esp_driver_spi",
+      "version": "v6.0",
+      "supplier": {
+        "name": "Espressif Systems (Shanghai) CO LTD"
+      },
+      "purl": "pkg:github/espressif/esp-idf@662a3be354759d9487bf4b1a629fadb766cb1800#components/esp_driver_spi",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/espressif/esp-idf.git@662a3be354759d9487bf4b1a629fadb766cb1800#components/esp_driver_spi"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "COMPONENT-esp-driver-touch-sens",
+      "name": "component-esp_driver_touch_sens",
+      "version": "v6.0",
+      "supplier": {
+        "name": "Espressif Systems (Shanghai) CO LTD"
+      },
+      "purl": "pkg:github/espressif/esp-idf@662a3be354759d9487bf4b1a629fadb766cb1800#components/esp_driver_touch_sens",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/espressif/esp-idf.git@662a3be354759d9487bf4b1a629fadb766cb1800#components/esp_driver_touch_sens"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "COMPONENT-esp-driver-tsens",
+      "name": "component-esp_driver_tsens",
+      "version": "v6.0",
+      "supplier": {
+        "name": "Espressif Systems (Shanghai) CO LTD"
+      },
+      "purl": "pkg:github/espressif/esp-idf@662a3be354759d9487bf4b1a629fadb766cb1800#components/esp_driver_tsens",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/espressif/esp-idf.git@662a3be354759d9487bf4b1a629fadb766cb1800#components/esp_driver_tsens"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "COMPONENT-esp-driver-twai",
+      "name": "component-esp_driver_twai",
+      "version": "v6.0",
+      "supplier": {
+        "name": "Espressif Systems (Shanghai) CO LTD"
+      },
+      "purl": "pkg:github/espressif/esp-idf@662a3be354759d9487bf4b1a629fadb766cb1800#components/esp_driver_twai",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/espressif/esp-idf.git@662a3be354759d9487bf4b1a629fadb766cb1800#components/esp_driver_twai"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "COMPONENT-esp-driver-uart",
+      "name": "component-esp_driver_uart",
+      "version": "v6.0",
+      "supplier": {
+        "name": "Espressif Systems (Shanghai) CO LTD"
+      },
+      "purl": "pkg:github/espressif/esp-idf@662a3be354759d9487bf4b1a629fadb766cb1800#components/esp_driver_uart",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/espressif/esp-idf.git@662a3be354759d9487bf4b1a629fadb766cb1800#components/esp_driver_uart"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "COMPONENT-esp-driver-usb-serial-jtag",
+      "name": "component-esp_driver_usb_serial_jtag",
+      "version": "v6.0",
+      "supplier": {
+        "name": "Espressif Systems (Shanghai) CO LTD"
+      },
+      "purl": "pkg:github/espressif/esp-idf@662a3be354759d9487bf4b1a629fadb766cb1800#components/esp_driver_usb_serial_jtag",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/espressif/esp-idf.git@662a3be354759d9487bf4b1a629fadb766cb1800#components/esp_driver_usb_serial_jtag"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "COMPONENT-esp-eth",
+      "name": "component-esp_eth",
+      "version": "v6.0",
+      "supplier": {
+        "name": "Espressif Systems (Shanghai) CO LTD"
+      },
+      "purl": "pkg:github/espressif/esp-idf@662a3be354759d9487bf4b1a629fadb766cb1800#components/esp_eth",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/espressif/esp-idf.git@662a3be354759d9487bf4b1a629fadb766cb1800#components/esp_eth"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "COMPONENT-esp-event",
+      "name": "component-esp_event",
+      "version": "v6.0",
+      "supplier": {
+        "name": "Espressif Systems (Shanghai) CO LTD"
+      },
+      "purl": "pkg:github/espressif/esp-idf@662a3be354759d9487bf4b1a629fadb766cb1800#components/esp_event",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/espressif/esp-idf.git@662a3be354759d9487bf4b1a629fadb766cb1800#components/esp_event"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "COMPONENT-esp-gdbstub",
+      "name": "component-esp_gdbstub",
+      "version": "v6.0",
+      "supplier": {
+        "name": "Espressif Systems (Shanghai) CO LTD"
+      },
+      "purl": "pkg:github/espressif/esp-idf@662a3be354759d9487bf4b1a629fadb766cb1800#components/esp_gdbstub",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/espressif/esp-idf.git@662a3be354759d9487bf4b1a629fadb766cb1800#components/esp_gdbstub"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "COMPONENT-esp-hal-ana-cmpr",
+      "name": "component-esp_hal_ana_cmpr",
+      "version": "v6.0",
+      "supplier": {
+        "name": "Espressif Systems (Shanghai) CO LTD"
+      },
+      "purl": "pkg:github/espressif/esp-idf@662a3be354759d9487bf4b1a629fadb766cb1800#components/esp_hal_ana_cmpr",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/espressif/esp-idf.git@662a3be354759d9487bf4b1a629fadb766cb1800#components/esp_hal_ana_cmpr"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "COMPONENT-esp-hal-ana-conv",
+      "name": "component-esp_hal_ana_conv",
+      "version": "v6.0",
+      "supplier": {
+        "name": "Espressif Systems (Shanghai) CO LTD"
+      },
+      "purl": "pkg:github/espressif/esp-idf@662a3be354759d9487bf4b1a629fadb766cb1800#components/esp_hal_ana_conv",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/espressif/esp-idf.git@662a3be354759d9487bf4b1a629fadb766cb1800#components/esp_hal_ana_conv"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "COMPONENT-esp-hal-cam",
+      "name": "component-esp_hal_cam",
+      "version": "v6.0",
+      "supplier": {
+        "name": "Espressif Systems (Shanghai) CO LTD"
+      },
+      "purl": "pkg:github/espressif/esp-idf@662a3be354759d9487bf4b1a629fadb766cb1800#components/esp_hal_cam",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/espressif/esp-idf.git@662a3be354759d9487bf4b1a629fadb766cb1800#components/esp_hal_cam"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "COMPONENT-esp-hal-clock",
+      "name": "component-esp_hal_clock",
+      "version": "v6.0",
+      "supplier": {
+        "name": "Espressif Systems (Shanghai) CO LTD"
+      },
+      "purl": "pkg:github/espressif/esp-idf@662a3be354759d9487bf4b1a629fadb766cb1800#components/esp_hal_clock",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/espressif/esp-idf.git@662a3be354759d9487bf4b1a629fadb766cb1800#components/esp_hal_clock"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "COMPONENT-esp-hal-dma",
+      "name": "component-esp_hal_dma",
+      "version": "v6.0",
+      "supplier": {
+        "name": "Espressif Systems (Shanghai) CO LTD"
+      },
+      "purl": "pkg:github/espressif/esp-idf@662a3be354759d9487bf4b1a629fadb766cb1800#components/esp_hal_dma",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/espressif/esp-idf.git@662a3be354759d9487bf4b1a629fadb766cb1800#components/esp_hal_dma"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "COMPONENT-esp-hal-gpio",
+      "name": "component-esp_hal_gpio",
+      "version": "v6.0",
+      "supplier": {
+        "name": "Espressif Systems (Shanghai) CO LTD"
+      },
+      "purl": "pkg:github/espressif/esp-idf@662a3be354759d9487bf4b1a629fadb766cb1800#components/esp_hal_gpio",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/espressif/esp-idf.git@662a3be354759d9487bf4b1a629fadb766cb1800#components/esp_hal_gpio"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "COMPONENT-esp-hal-gpspi",
+      "name": "component-esp_hal_gpspi",
+      "version": "v6.0",
+      "supplier": {
+        "name": "Espressif Systems (Shanghai) CO LTD"
+      },
+      "purl": "pkg:github/espressif/esp-idf@662a3be354759d9487bf4b1a629fadb766cb1800#components/esp_hal_gpspi",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/espressif/esp-idf.git@662a3be354759d9487bf4b1a629fadb766cb1800#components/esp_hal_gpspi"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "COMPONENT-esp-hal-i2c",
+      "name": "component-esp_hal_i2c",
+      "version": "v6.0",
+      "supplier": {
+        "name": "Espressif Systems (Shanghai) CO LTD"
+      },
+      "purl": "pkg:github/espressif/esp-idf@662a3be354759d9487bf4b1a629fadb766cb1800#components/esp_hal_i2c",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/espressif/esp-idf.git@662a3be354759d9487bf4b1a629fadb766cb1800#components/esp_hal_i2c"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "COMPONENT-esp-hal-i2s",
+      "name": "component-esp_hal_i2s",
+      "version": "v6.0",
+      "supplier": {
+        "name": "Espressif Systems (Shanghai) CO LTD"
+      },
+      "purl": "pkg:github/espressif/esp-idf@662a3be354759d9487bf4b1a629fadb766cb1800#components/esp_hal_i2s",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/espressif/esp-idf.git@662a3be354759d9487bf4b1a629fadb766cb1800#components/esp_hal_i2s"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "COMPONENT-esp-hal-ieee802154",
+      "name": "component-esp_hal_ieee802154",
+      "version": "v6.0",
+      "supplier": {
+        "name": "Espressif Systems (Shanghai) CO LTD"
+      },
+      "purl": "pkg:github/espressif/esp-idf@662a3be354759d9487bf4b1a629fadb766cb1800#components/esp_hal_ieee802154",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/espressif/esp-idf.git@662a3be354759d9487bf4b1a629fadb766cb1800#components/esp_hal_ieee802154"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "COMPONENT-esp-hal-jpeg",
+      "name": "component-esp_hal_jpeg",
+      "version": "v6.0",
+      "supplier": {
+        "name": "Espressif Systems (Shanghai) CO LTD"
+      },
+      "purl": "pkg:github/espressif/esp-idf@662a3be354759d9487bf4b1a629fadb766cb1800#components/esp_hal_jpeg",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/espressif/esp-idf.git@662a3be354759d9487bf4b1a629fadb766cb1800#components/esp_hal_jpeg"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "COMPONENT-esp-hal-lcd",
+      "name": "component-esp_hal_lcd",
+      "version": "v6.0",
+      "supplier": {
+        "name": "Espressif Systems (Shanghai) CO LTD"
+      },
+      "purl": "pkg:github/espressif/esp-idf@662a3be354759d9487bf4b1a629fadb766cb1800#components/esp_hal_lcd",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/espressif/esp-idf.git@662a3be354759d9487bf4b1a629fadb766cb1800#components/esp_hal_lcd"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "COMPONENT-esp-hal-ledc",
+      "name": "component-esp_hal_ledc",
+      "version": "v6.0",
+      "supplier": {
+        "name": "Espressif Systems (Shanghai) CO LTD"
+      },
+      "purl": "pkg:github/espressif/esp-idf@662a3be354759d9487bf4b1a629fadb766cb1800#components/esp_hal_ledc",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/espressif/esp-idf.git@662a3be354759d9487bf4b1a629fadb766cb1800#components/esp_hal_ledc"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "COMPONENT-esp-hal-mcpwm",
+      "name": "component-esp_hal_mcpwm",
+      "version": "v6.0",
+      "supplier": {
+        "name": "Espressif Systems (Shanghai) CO LTD"
+      },
+      "purl": "pkg:github/espressif/esp-idf@662a3be354759d9487bf4b1a629fadb766cb1800#components/esp_hal_mcpwm",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/espressif/esp-idf.git@662a3be354759d9487bf4b1a629fadb766cb1800#components/esp_hal_mcpwm"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "COMPONENT-esp-hal-mspi",
+      "name": "component-esp_hal_mspi",
+      "version": "v6.0",
+      "supplier": {
+        "name": "Espressif Systems (Shanghai) CO LTD"
+      },
+      "purl": "pkg:github/espressif/esp-idf@662a3be354759d9487bf4b1a629fadb766cb1800#components/esp_hal_mspi",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/espressif/esp-idf.git@662a3be354759d9487bf4b1a629fadb766cb1800#components/esp_hal_mspi"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "COMPONENT-esp-hal-parlio",
+      "name": "component-esp_hal_parlio",
+      "version": "v6.0",
+      "supplier": {
+        "name": "Espressif Systems (Shanghai) CO LTD"
+      },
+      "purl": "pkg:github/espressif/esp-idf@662a3be354759d9487bf4b1a629fadb766cb1800#components/esp_hal_parlio",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/espressif/esp-idf.git@662a3be354759d9487bf4b1a629fadb766cb1800#components/esp_hal_parlio"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "COMPONENT-esp-hal-pcnt",
+      "name": "component-esp_hal_pcnt",
+      "version": "v6.0",
+      "supplier": {
+        "name": "Espressif Systems (Shanghai) CO LTD"
+      },
+      "purl": "pkg:github/espressif/esp-idf@662a3be354759d9487bf4b1a629fadb766cb1800#components/esp_hal_pcnt",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/espressif/esp-idf.git@662a3be354759d9487bf4b1a629fadb766cb1800#components/esp_hal_pcnt"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "COMPONENT-esp-hal-pmu",
+      "name": "component-esp_hal_pmu",
+      "version": "v6.0",
+      "supplier": {
+        "name": "Espressif Systems (Shanghai) CO LTD"
+      },
+      "purl": "pkg:github/espressif/esp-idf@662a3be354759d9487bf4b1a629fadb766cb1800#components/esp_hal_pmu",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/espressif/esp-idf.git@662a3be354759d9487bf4b1a629fadb766cb1800#components/esp_hal_pmu"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "COMPONENT-esp-hal-ppa",
+      "name": "component-esp_hal_ppa",
+      "version": "v6.0",
+      "supplier": {
+        "name": "Espressif Systems (Shanghai) CO LTD"
+      },
+      "purl": "pkg:github/espressif/esp-idf@662a3be354759d9487bf4b1a629fadb766cb1800#components/esp_hal_ppa",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/espressif/esp-idf.git@662a3be354759d9487bf4b1a629fadb766cb1800#components/esp_hal_ppa"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "COMPONENT-esp-hal-rmt",
+      "name": "component-esp_hal_rmt",
+      "version": "v6.0",
+      "supplier": {
+        "name": "Espressif Systems (Shanghai) CO LTD"
+      },
+      "purl": "pkg:github/espressif/esp-idf@662a3be354759d9487bf4b1a629fadb766cb1800#components/esp_hal_rmt",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/espressif/esp-idf.git@662a3be354759d9487bf4b1a629fadb766cb1800#components/esp_hal_rmt"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "COMPONENT-esp-hal-rtc-timer",
+      "name": "component-esp_hal_rtc_timer",
+      "version": "v6.0",
+      "supplier": {
+        "name": "Espressif Systems (Shanghai) CO LTD"
+      },
+      "purl": "pkg:github/espressif/esp-idf@662a3be354759d9487bf4b1a629fadb766cb1800#components/esp_hal_rtc_timer",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/espressif/esp-idf.git@662a3be354759d9487bf4b1a629fadb766cb1800#components/esp_hal_rtc_timer"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "COMPONENT-esp-hal-security",
+      "name": "component-esp_hal_security",
+      "version": "v6.0",
+      "supplier": {
+        "name": "Espressif Systems (Shanghai) CO LTD"
+      },
+      "purl": "pkg:github/espressif/esp-idf@662a3be354759d9487bf4b1a629fadb766cb1800#components/esp_hal_security",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/espressif/esp-idf.git@662a3be354759d9487bf4b1a629fadb766cb1800#components/esp_hal_security"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "COMPONENT-esp-hal-timg",
+      "name": "component-esp_hal_timg",
+      "version": "v6.0",
+      "supplier": {
+        "name": "Espressif Systems (Shanghai) CO LTD"
+      },
+      "purl": "pkg:github/espressif/esp-idf@662a3be354759d9487bf4b1a629fadb766cb1800#components/esp_hal_timg",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/espressif/esp-idf.git@662a3be354759d9487bf4b1a629fadb766cb1800#components/esp_hal_timg"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "COMPONENT-esp-hal-touch-sens",
+      "name": "component-esp_hal_touch_sens",
+      "version": "v6.0",
+      "supplier": {
+        "name": "Espressif Systems (Shanghai) CO LTD"
+      },
+      "purl": "pkg:github/espressif/esp-idf@662a3be354759d9487bf4b1a629fadb766cb1800#components/esp_hal_touch_sens",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/espressif/esp-idf.git@662a3be354759d9487bf4b1a629fadb766cb1800#components/esp_hal_touch_sens"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "COMPONENT-esp-hal-twai",
+      "name": "component-esp_hal_twai",
+      "version": "v6.0",
+      "supplier": {
+        "name": "Espressif Systems (Shanghai) CO LTD"
+      },
+      "purl": "pkg:github/espressif/esp-idf@662a3be354759d9487bf4b1a629fadb766cb1800#components/esp_hal_twai",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/espressif/esp-idf.git@662a3be354759d9487bf4b1a629fadb766cb1800#components/esp_hal_twai"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "COMPONENT-esp-hal-uart",
+      "name": "component-esp_hal_uart",
+      "version": "v6.0",
+      "supplier": {
+        "name": "Espressif Systems (Shanghai) CO LTD"
+      },
+      "purl": "pkg:github/espressif/esp-idf@662a3be354759d9487bf4b1a629fadb766cb1800#components/esp_hal_uart",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/espressif/esp-idf.git@662a3be354759d9487bf4b1a629fadb766cb1800#components/esp_hal_uart"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "COMPONENT-esp-hal-usb",
+      "name": "component-esp_hal_usb",
+      "version": "v6.0",
+      "supplier": {
+        "name": "Espressif Systems (Shanghai) CO LTD"
+      },
+      "purl": "pkg:github/espressif/esp-idf@662a3be354759d9487bf4b1a629fadb766cb1800#components/esp_hal_usb",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/espressif/esp-idf.git@662a3be354759d9487bf4b1a629fadb766cb1800#components/esp_hal_usb"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "COMPONENT-esp-hal-wdt",
+      "name": "component-esp_hal_wdt",
+      "version": "v6.0",
+      "supplier": {
+        "name": "Espressif Systems (Shanghai) CO LTD"
+      },
+      "purl": "pkg:github/espressif/esp-idf@662a3be354759d9487bf4b1a629fadb766cb1800#components/esp_hal_wdt",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/espressif/esp-idf.git@662a3be354759d9487bf4b1a629fadb766cb1800#components/esp_hal_wdt"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "COMPONENT-esp-hid",
+      "name": "component-esp_hid",
+      "version": "v6.0",
+      "supplier": {
+        "name": "Espressif Systems (Shanghai) CO LTD"
+      },
+      "purl": "pkg:github/espressif/esp-idf@662a3be354759d9487bf4b1a629fadb766cb1800#components/esp_hid",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/espressif/esp-idf.git@662a3be354759d9487bf4b1a629fadb766cb1800#components/esp_hid"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "COMPONENT-esp-http-client",
+      "name": "component-esp_http_client",
+      "version": "v6.0",
+      "supplier": {
+        "name": "Espressif Systems (Shanghai) CO LTD"
+      },
+      "purl": "pkg:github/espressif/esp-idf@662a3be354759d9487bf4b1a629fadb766cb1800#components/esp_http_client",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/espressif/esp-idf.git@662a3be354759d9487bf4b1a629fadb766cb1800#components/esp_http_client"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "COMPONENT-esp-http-server",
+      "name": "component-esp_http_server",
+      "version": "v6.0",
+      "supplier": {
+        "name": "Espressif Systems (Shanghai) CO LTD"
+      },
+      "purl": "pkg:github/espressif/esp-idf@662a3be354759d9487bf4b1a629fadb766cb1800#components/esp_http_server",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/espressif/esp-idf.git@662a3be354759d9487bf4b1a629fadb766cb1800#components/esp_http_server"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "COMPONENT-esp-https-ota",
+      "name": "component-esp_https_ota",
+      "version": "v6.0",
+      "supplier": {
+        "name": "Espressif Systems (Shanghai) CO LTD"
+      },
+      "purl": "pkg:github/espressif/esp-idf@662a3be354759d9487bf4b1a629fadb766cb1800#components/esp_https_ota",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/espressif/esp-idf.git@662a3be354759d9487bf4b1a629fadb766cb1800#components/esp_https_ota"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "COMPONENT-esp-https-server",
+      "name": "component-esp_https_server",
+      "version": "v6.0",
+      "supplier": {
+        "name": "Espressif Systems (Shanghai) CO LTD"
+      },
+      "purl": "pkg:github/espressif/esp-idf@662a3be354759d9487bf4b1a629fadb766cb1800#components/esp_https_server",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/espressif/esp-idf.git@662a3be354759d9487bf4b1a629fadb766cb1800#components/esp_https_server"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "COMPONENT-esp-hw-support",
+      "name": "component-esp_hw_support",
+      "version": "v6.0",
+      "supplier": {
+        "name": "Espressif Systems (Shanghai) CO LTD"
+      },
+      "purl": "pkg:github/espressif/esp-idf@662a3be354759d9487bf4b1a629fadb766cb1800#components/esp_hw_support",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/espressif/esp-idf.git@662a3be354759d9487bf4b1a629fadb766cb1800#components/esp_hw_support"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "COMPONENT-esp-lcd",
+      "name": "component-esp_lcd",
+      "version": "v6.0",
+      "supplier": {
+        "name": "Espressif Systems (Shanghai) CO LTD"
+      },
+      "purl": "pkg:github/espressif/esp-idf@662a3be354759d9487bf4b1a629fadb766cb1800#components/esp_lcd",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/espressif/esp-idf.git@662a3be354759d9487bf4b1a629fadb766cb1800#components/esp_lcd"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "COMPONENT-esp-libc",
+      "name": "esp_libc",
+      "version": "v6.0",
+      "supplier": {
+        "name": "Espressif Systems (Shanghai) CO LTD"
+      },
+      "publisher": "Espressif Systems (Shanghai) CO LTD",
+      "description": "An open-source C standard library implementation with additional features and patches from Espressif.",
+      "purl": "pkg:github/espressif/esp-idf@662a3be354759d9487bf4b1a629fadb766cb1800#components/esp_libc",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/espressif/esp-idf.git@662a3be354759d9487bf4b1a629fadb766cb1800#components/esp_libc"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "VIRTPACKAGE-esp-libc-sbom-picolibc.yml",
+      "name": "picolib",
+      "version": "1.8.10",
+      "supplier": {
+        "name": "Espressif Systems (Shanghai) CO LTD"
+      },
+      "publisher": "keithp.com/picolibc",
+      "description": "C Libraries for Smaller Embedded Systems",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/espressif/esp-idf.git@662a3be354759d9487bf4b1a629fadb766cb1800#components/esp_libc"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "COMPONENT-esp-local-ctrl",
+      "name": "component-esp_local_ctrl",
+      "version": "v6.0",
+      "supplier": {
+        "name": "Espressif Systems (Shanghai) CO LTD"
+      },
+      "purl": "pkg:github/espressif/esp-idf@662a3be354759d9487bf4b1a629fadb766cb1800#components/esp_local_ctrl",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/espressif/esp-idf.git@662a3be354759d9487bf4b1a629fadb766cb1800#components/esp_local_ctrl"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "COMPONENT-esp-mm",
+      "name": "component-esp_mm",
+      "version": "v6.0",
+      "supplier": {
+        "name": "Espressif Systems (Shanghai) CO LTD"
+      },
+      "purl": "pkg:github/espressif/esp-idf@662a3be354759d9487bf4b1a629fadb766cb1800#components/esp_mm",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/espressif/esp-idf.git@662a3be354759d9487bf4b1a629fadb766cb1800#components/esp_mm"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "COMPONENT-esp-netif",
+      "name": "component-esp_netif",
+      "version": "v6.0",
+      "supplier": {
+        "name": "Espressif Systems (Shanghai) CO LTD"
+      },
+      "purl": "pkg:github/espressif/esp-idf@662a3be354759d9487bf4b1a629fadb766cb1800#components/esp_netif",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/espressif/esp-idf.git@662a3be354759d9487bf4b1a629fadb766cb1800#components/esp_netif"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "COMPONENT-esp-netif-stack",
+      "name": "component-esp_netif_stack",
+      "version": "v6.0",
+      "supplier": {
+        "name": "Espressif Systems (Shanghai) CO LTD"
+      },
+      "purl": "pkg:github/espressif/esp-idf@662a3be354759d9487bf4b1a629fadb766cb1800#components/esp_netif_stack",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/espressif/esp-idf.git@662a3be354759d9487bf4b1a629fadb766cb1800#components/esp_netif_stack"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "COMPONENT-esp-partition",
+      "name": "component-esp_partition",
+      "version": "v6.0",
+      "supplier": {
+        "name": "Espressif Systems (Shanghai) CO LTD"
+      },
+      "purl": "pkg:github/espressif/esp-idf@662a3be354759d9487bf4b1a629fadb766cb1800#components/esp_partition",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/espressif/esp-idf.git@662a3be354759d9487bf4b1a629fadb766cb1800#components/esp_partition"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "COMPONENT-esp-phy",
+      "name": "component-esp_phy",
+      "version": "v6.0",
+      "supplier": {
+        "name": "Espressif Systems (Shanghai) CO LTD"
+      },
+      "purl": "pkg:github/espressif/esp-idf@662a3be354759d9487bf4b1a629fadb766cb1800#components/esp_phy",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/espressif/esp-idf.git@662a3be354759d9487bf4b1a629fadb766cb1800#components/esp_phy"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "SUBMODULE-esp-phy-lib",
+      "name": "submodule-esp_phy-lib",
+      "version": "v6.0",
+      "supplier": {
+        "name": "Espressif Systems (Shanghai) CO LTD"
+      },
+      "purl": "pkg:github/espressif/esp-phy-lib@3d57415af6e4c92eff2c4c3463e20a51d7340aba",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/espressif/esp-phy-lib.git@3d57415af6e4c92eff2c4c3463e20a51d7340aba"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "COMPONENT-esp-pm",
+      "name": "component-esp_pm",
+      "version": "v6.0",
+      "supplier": {
+        "name": "Espressif Systems (Shanghai) CO LTD"
+      },
+      "purl": "pkg:github/espressif/esp-idf@662a3be354759d9487bf4b1a629fadb766cb1800#components/esp_pm",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/espressif/esp-idf.git@662a3be354759d9487bf4b1a629fadb766cb1800#components/esp_pm"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "COMPONENT-esp-psram",
+      "name": "component-esp_psram",
+      "version": "v6.0",
+      "supplier": {
+        "name": "Espressif Systems (Shanghai) CO LTD"
+      },
+      "purl": "pkg:github/espressif/esp-idf@662a3be354759d9487bf4b1a629fadb766cb1800#components/esp_psram",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/espressif/esp-idf.git@662a3be354759d9487bf4b1a629fadb766cb1800#components/esp_psram"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "COMPONENT-esp-ringbuf",
+      "name": "component-esp_ringbuf",
+      "version": "v6.0",
+      "supplier": {
+        "name": "Espressif Systems (Shanghai) CO LTD"
+      },
+      "purl": "pkg:github/espressif/esp-idf@662a3be354759d9487bf4b1a629fadb766cb1800#components/esp_ringbuf",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/espressif/esp-idf.git@662a3be354759d9487bf4b1a629fadb766cb1800#components/esp_ringbuf"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "COMPONENT-esp-rom",
+      "name": "component-esp_rom",
+      "version": "v6.0",
+      "supplier": {
+        "name": "Espressif Systems (Shanghai) CO LTD"
+      },
+      "purl": "pkg:github/espressif/esp-idf@662a3be354759d9487bf4b1a629fadb766cb1800#components/esp_rom",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/espressif/esp-idf.git@662a3be354759d9487bf4b1a629fadb766cb1800#components/esp_rom"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "COMPONENT-esp-security",
+      "name": "component-esp_security",
+      "version": "v6.0",
+      "supplier": {
+        "name": "Espressif Systems (Shanghai) CO LTD"
+      },
+      "purl": "pkg:github/espressif/esp-idf@662a3be354759d9487bf4b1a629fadb766cb1800#components/esp_security",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/espressif/esp-idf.git@662a3be354759d9487bf4b1a629fadb766cb1800#components/esp_security"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "COMPONENT-esp-stdio",
+      "name": "component-esp_stdio",
+      "version": "v6.0",
+      "supplier": {
+        "name": "Espressif Systems (Shanghai) CO LTD"
+      },
+      "purl": "pkg:github/espressif/esp-idf@662a3be354759d9487bf4b1a629fadb766cb1800#components/esp_stdio",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/espressif/esp-idf.git@662a3be354759d9487bf4b1a629fadb766cb1800#components/esp_stdio"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "COMPONENT-esp-system",
+      "name": "component-esp_system",
+      "version": "v6.0",
+      "supplier": {
+        "name": "Espressif Systems (Shanghai) CO LTD"
+      },
+      "purl": "pkg:github/espressif/esp-idf@662a3be354759d9487bf4b1a629fadb766cb1800#components/esp_system",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/espressif/esp-idf.git@662a3be354759d9487bf4b1a629fadb766cb1800#components/esp_system"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "COMPONENT-esp-timer",
+      "name": "component-esp_timer",
+      "version": "v6.0",
+      "supplier": {
+        "name": "Espressif Systems (Shanghai) CO LTD"
+      },
+      "purl": "pkg:github/espressif/esp-idf@662a3be354759d9487bf4b1a629fadb766cb1800#components/esp_timer",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/espressif/esp-idf.git@662a3be354759d9487bf4b1a629fadb766cb1800#components/esp_timer"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "COMPONENT-esp-trace",
+      "name": "component-esp_trace",
+      "version": "v6.0",
+      "supplier": {
+        "name": "Espressif Systems (Shanghai) CO LTD"
+      },
+      "purl": "pkg:github/espressif/esp-idf@662a3be354759d9487bf4b1a629fadb766cb1800#components/esp_trace",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/espressif/esp-idf.git@662a3be354759d9487bf4b1a629fadb766cb1800#components/esp_trace"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "COMPONENT-esp-usb-cdc-rom-console",
+      "name": "component-esp_usb_cdc_rom_console",
+      "version": "v6.0",
+      "supplier": {
+        "name": "Espressif Systems (Shanghai) CO LTD"
+      },
+      "purl": "pkg:github/espressif/esp-idf@662a3be354759d9487bf4b1a629fadb766cb1800#components/esp_usb_cdc_rom_console",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/espressif/esp-idf.git@662a3be354759d9487bf4b1a629fadb766cb1800#components/esp_usb_cdc_rom_console"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "COMPONENT-esp-wifi",
+      "name": "component-esp_wifi",
+      "version": "v6.0",
+      "supplier": {
+        "name": "Espressif Systems (Shanghai) CO LTD"
+      },
+      "purl": "pkg:github/espressif/esp-idf@662a3be354759d9487bf4b1a629fadb766cb1800#components/esp_wifi",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/espressif/esp-idf.git@662a3be354759d9487bf4b1a629fadb766cb1800#components/esp_wifi"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "SUBMODULE-esp-wifi-lib",
+      "name": "submodule-esp_wifi-lib",
+      "version": "v6.0",
+      "supplier": {
+        "name": "Espressif Systems (Shanghai) CO LTD"
+      },
+      "purl": "pkg:github/espressif/esp32-wifi-lib@bb6d7baf164bd240bdd34947c3961a7bc457e96b",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/espressif/esp32-wifi-lib.git@bb6d7baf164bd240bdd34947c3961a7bc457e96b"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "COMPONENT-espcoredump",
+      "name": "component-espcoredump",
+      "version": "v6.0",
+      "supplier": {
+        "name": "Espressif Systems (Shanghai) CO LTD"
+      },
+      "purl": "pkg:github/espressif/esp-idf@662a3be354759d9487bf4b1a629fadb766cb1800#components/espcoredump",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/espressif/esp-idf.git@662a3be354759d9487bf4b1a629fadb766cb1800#components/espcoredump"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "COMPONENT-espressif--button",
+      "name": "component-espressif__button",
+      "version": "4.2.3",
+      "supplier": {
+        "name": "Espressif Systems (Shanghai) CO LTD"
+      },
+      "description": "GPIO and ADC and Matrix button driver",
+      "purl": "pkg:github/espressif/esp-iot-solution@be7379fd47a5c787ae50b3a0d6ce6d585ef65045#components/button",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "git://github.com/espressif/esp-iot-solution.git"
+        },
+        {
+          "type": "distribution",
+          "url": "https://github.com/espressif/esp-iot-solution/tree/master/components/button"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "COMPONENT-espressif--cbor",
+      "name": "component-espressif__cbor",
+      "version": "7.1.0",
+      "supplier": {
+        "name": "Espressif Systems (Shanghai) CO LTD"
+      },
+      "description": "CBOR: Concise Binary Object Representation Library",
+      "purl": "pkg:github/espressif/idf-extra-components@127aee1fcee5bcbf3198f14599aa5cf1277751e2#cbor",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "git://github.com/espressif/idf-extra-components.git"
+        },
+        {
+          "type": "distribution",
+          "url": "https://github.com/espressif/idf-extra-components/tree/master/cbor"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "VIRTPACKAGE-espressif--cbor-sbom-cbor.yml",
+      "name": "tinycbor",
+      "version": "7.1.0",
+      "supplier": {
+        "name": "Intel Corporation <https://www.intel.com>"
+      },
+      "description": "Concise Binary Object Representation encoder and decoder, packaged for ESP-IDF",
+      "cpe": "cpe:2.3:a:intel:tinycbor:7.1.0:*:*:*:*:*:*:*",
+      "purl": "pkg:github/intel/tinycbor@7.1.0",
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://github.com/intel/tinycbor"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "COMPONENT-espressif--cmake-utilities",
+      "name": "component-espressif__cmake_utilities",
+      "version": "1.4.1",
+      "supplier": {
+        "name": "Espressif Systems (Shanghai) CO LTD"
+      },
+      "description": "A collection of useful cmake utilities",
+      "purl": "pkg:github/espressif/esp-iot-solution@da53cfaa90b63085ef21f721f7593b5e2747d448#tools/cmake_utilities",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "git://github.com/espressif/esp-iot-solution.git"
+        },
+        {
+          "type": "distribution",
+          "url": "https://github.com/espressif/esp-iot-solution/tree/master/tools/cmake_utilities"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "COMPONENT-espressif--mqtt",
+      "name": "component-espressif__mqtt",
+      "version": "1.1.0",
+      "supplier": {
+        "name": "Espressif Systems <support@espressif.com>"
+      },
+      "description": "ESP-MQTT - A robust MQTT client library for ESP32 microcontrollers supporting MQTT 3.1.1 and 5.0 protocols with multiple transport layers",
+      "licenses": [
+        {
+          "expression": "Apache-2.0",
+          "acknowledgement": "declared"
+        }
+      ],
+      "purl": "pkg:github/espressif/esp-mqtt@1a1e5788a5cf57a0f44a3c6c061407f6c9be1026",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "git://github.com/espressif/esp-mqtt.git"
+        },
+        {
+          "type": "distribution",
+          "url": "https://github.com/espressif/esp-mqtt"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "COMPONENT-esptool-py",
+      "name": "component-esptool_py",
+      "version": "v6.0",
+      "supplier": {
+        "name": "Espressif Systems (Shanghai) CO LTD"
+      },
+      "purl": "pkg:github/espressif/esp-idf@662a3be354759d9487bf4b1a629fadb766cb1800#components/esptool_py",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/espressif/esp-idf.git@662a3be354759d9487bf4b1a629fadb766cb1800#components/esptool_py"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "COMPONENT-fatfs",
+      "name": "FatFs",
+      "version": "R0.15",
+      "supplier": {
+        "name": "Espressif Systems (Shanghai) CO LTD"
+      },
+      "publisher": "ChaN",
+      "description": "Generic FAT Filesystem Module for embedded systems.",
+      "purl": "pkg:github/espressif/esp-idf@662a3be354759d9487bf4b1a629fadb766cb1800#components/fatfs",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/espressif/esp-idf.git@662a3be354759d9487bf4b1a629fadb766cb1800#components/fatfs"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "COMPONENT-freertos",
+      "name": "component-freertos",
+      "version": "v6.0",
+      "supplier": {
+        "name": "Espressif Systems (Shanghai) CO LTD"
+      },
+      "purl": "pkg:github/espressif/esp-idf@662a3be354759d9487bf4b1a629fadb766cb1800#components/freertos",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/espressif/esp-idf.git@662a3be354759d9487bf4b1a629fadb766cb1800#components/freertos"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "SUBPACKAGE-freertos-FreeRTOS-Kernel",
+      "name": "freertos",
+      "version": "10.5.1",
+      "supplier": {
+        "name": "Espressif Systems (Shanghai) CO LTD"
+      },
+      "publisher": "Amazon Web Services",
+      "description": "An open-source, real-time operating system (RTOS) with additional features and patches from Espressif.",
+      "cpe": "cpe:2.3:o:amazon:freertos:10.5.1:*:*:*:*:*:*:*",
+      "purl": "pkg:github/espressif/esp-idf@662a3be354759d9487bf4b1a629fadb766cb1800#components/freertos/FreeRTOS-Kernel",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/espressif/esp-idf.git@662a3be354759d9487bf4b1a629fadb766cb1800#components/freertos/FreeRTOS-Kernel"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "COMPONENT-hal",
+      "name": "component-hal",
+      "version": "v6.0",
+      "supplier": {
+        "name": "Espressif Systems (Shanghai) CO LTD"
+      },
+      "purl": "pkg:github/espressif/esp-idf@662a3be354759d9487bf4b1a629fadb766cb1800#components/hal",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/espressif/esp-idf.git@662a3be354759d9487bf4b1a629fadb766cb1800#components/hal"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "COMPONENT-heap",
+      "name": "component-heap",
+      "version": "v6.0",
+      "supplier": {
+        "name": "Espressif Systems (Shanghai) CO LTD"
+      },
+      "purl": "pkg:github/espressif/esp-idf@662a3be354759d9487bf4b1a629fadb766cb1800#components/heap",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/espressif/esp-idf.git@662a3be354759d9487bf4b1a629fadb766cb1800#components/heap"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "SUBMODULE-heap-tlsf",
+      "name": "submodule-heap-tlsf",
+      "version": "v6.0",
+      "supplier": {
+        "name": "Espressif Systems (Shanghai) CO LTD"
+      },
+      "purl": "pkg:github/espressif/tlsf@2867f6883a12920b1969ff9624c0ab0e4185c2ce",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/espressif/tlsf.git@2867f6883a12920b1969ff9624c0ab0e4185c2ce"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "COMPONENT-http-parser",
+      "name": "HTTP Parser",
+      "version": "2.7.0",
+      "supplier": {
+        "name": "Espressif Systems (Shanghai) CO LTD"
+      },
+      "publisher": "NGINX, Joyent, Inc. and other Node contributors",
+      "description": "HTTP request/response parser for c.",
+      "purl": "pkg:github/espressif/esp-idf@662a3be354759d9487bf4b1a629fadb766cb1800#components/http_parser",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/espressif/esp-idf.git@662a3be354759d9487bf4b1a629fadb766cb1800#components/http_parser"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "COMPONENT-idf-test",
+      "name": "component-idf_test",
+      "version": "v6.0",
+      "supplier": {
+        "name": "Espressif Systems (Shanghai) CO LTD"
+      },
+      "purl": "pkg:github/espressif/esp-idf@662a3be354759d9487bf4b1a629fadb766cb1800#components/idf_test",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/espressif/esp-idf.git@662a3be354759d9487bf4b1a629fadb766cb1800#components/idf_test"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "COMPONENT-ieee802154",
+      "name": "component-ieee802154",
+      "version": "v6.0",
+      "supplier": {
+        "name": "Espressif Systems (Shanghai) CO LTD"
+      },
+      "purl": "pkg:github/espressif/esp-idf@662a3be354759d9487bf4b1a629fadb766cb1800#components/ieee802154",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/espressif/esp-idf.git@662a3be354759d9487bf4b1a629fadb766cb1800#components/ieee802154"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "COMPONENT-joltwallet--littlefs",
+      "name": "component-joltwallet__littlefs",
+      "version": "1.23.3",
+      "description": "LittleFS is a small fail-safe filesystem for micro-controllers.",
+      "purl": "pkg:github/joltwallet/esp_littlefs@295d6591e5bec11d6dce282ab53b476ba37262e1",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "git://github.com/joltwallet/esp_littlefs.git"
+        },
+        {
+          "type": "distribution",
+          "url": "https://github.com/joltwallet/esp_littlefs"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "COMPONENT-log",
+      "name": "component-log",
+      "version": "v6.0",
+      "supplier": {
+        "name": "Espressif Systems (Shanghai) CO LTD"
+      },
+      "purl": "pkg:github/espressif/esp-idf@662a3be354759d9487bf4b1a629fadb766cb1800#components/log",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/espressif/esp-idf.git@662a3be354759d9487bf4b1a629fadb766cb1800#components/log"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "COMPONENT-lwip",
+      "name": "component-lwip",
+      "version": "v6.0",
+      "supplier": {
+        "name": "Espressif Systems (Shanghai) CO LTD"
+      },
+      "purl": "pkg:github/espressif/esp-idf@662a3be354759d9487bf4b1a629fadb766cb1800#components/lwip",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/espressif/esp-idf.git@662a3be354759d9487bf4b1a629fadb766cb1800#components/lwip"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "SUBMODULE-lwip-lwip",
+      "name": "lwip",
+      "version": "2.2.0",
+      "supplier": {
+        "name": "Espressif Systems (Shanghai) CO LTD"
+      },
+      "publisher": "non-GNU software and documentation, lwIP Project <lwip-members@nongnu.org>",
+      "description": "A Lightweight TCP/IP stack with additional features and patches from Espressif.",
+      "cpe": "cpe:2.3:a:lwip_project:lwip:2.2.0:*:*:*:*:*:*:*",
+      "purl": "pkg:github/espressif/esp-lwip@fd432e4ee2cfb7f7f1c7eb7227e0173412e7b84e",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/espressif/esp-lwip.git@fd432e4ee2cfb7f7f1c7eb7227e0173412e7b84e"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "COMPONENT-main",
+      "name": "component-main",
+      "version": "c829c6d"
+    },
+    {
+      "type": "library",
+      "bom-ref": "COMPONENT-mbedtls",
+      "name": "component-mbedtls",
+      "version": "v6.0",
+      "supplier": {
+        "name": "Espressif Systems (Shanghai) CO LTD"
+      },
+      "purl": "pkg:github/espressif/esp-idf@662a3be354759d9487bf4b1a629fadb766cb1800#components/mbedtls",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/espressif/esp-idf.git@662a3be354759d9487bf4b1a629fadb766cb1800#components/mbedtls"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "SUBMODULE-mbedtls-mbedtls",
+      "name": "mbed_tls",
+      "version": "4.0.0",
+      "supplier": {
+        "name": "Espressif Systems (Shanghai) CO LTD"
+      },
+      "publisher": "Trusted Firmware <mbed-tls-security@lists.trustedfirmware.org>",
+      "description": "An open source, portable, easy to use, readable and flexible SSL library with additional features and patches from Espressif.",
+      "cpe": "cpe:2.3:a:arm:mbed_tls:4.0.0:*:*:*:*:*:*:*",
+      "purl": "pkg:github/espressif/mbedtls@582ff482038db6e4010dbf6f943d97b05ad06ea5",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/espressif/mbedtls.git@582ff482038db6e4010dbf6f943d97b05ad06ea5"
+        }
+      ],
+      "evidence": {
+        "identity": [
+          {
+            "field": "cpe",
+            "concludedValue": "cpe:2.3:a:trustedfirmware:mbed_tls:4.0.0:*:*:*:*:*:*:*"
+          }
+        ]
+      },
+      "properties": [
+        {
+          "name": "esp-idf-sbom:cve-keyword",
+          "value": "mbed tls"
+        },
+        {
+          "name": "esp-idf-sbom:cve-keyword",
+          "value": "mbedtls"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "COMPONENT-nvs-flash",
+      "name": "component-nvs_flash",
+      "version": "v6.0",
+      "supplier": {
+        "name": "Espressif Systems (Shanghai) CO LTD"
+      },
+      "purl": "pkg:github/espressif/esp-idf@662a3be354759d9487bf4b1a629fadb766cb1800#components/nvs_flash",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/espressif/esp-idf.git@662a3be354759d9487bf4b1a629fadb766cb1800#components/nvs_flash"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "COMPONENT-nvs-sec-provider",
+      "name": "component-nvs_sec_provider",
+      "version": "v6.0",
+      "supplier": {
+        "name": "Espressif Systems (Shanghai) CO LTD"
+      },
+      "purl": "pkg:github/espressif/esp-idf@662a3be354759d9487bf4b1a629fadb766cb1800#components/nvs_sec_provider",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/espressif/esp-idf.git@662a3be354759d9487bf4b1a629fadb766cb1800#components/nvs_sec_provider"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "COMPONENT-openthread",
+      "name": "openthread component",
+      "version": "2023-07-06",
+      "supplier": {
+        "name": "Espressif Systems (Shanghai) CO LTD"
+      },
+      "description": "Espressif fork of OpenThread project, used to maintain ESP-specific patches and release branches",
+      "purl": "pkg:github/espressif/esp-idf@662a3be354759d9487bf4b1a629fadb766cb1800#components/openthread",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/espressif/esp-idf.git@662a3be354759d9487bf4b1a629fadb766cb1800#components/openthread"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "SUBMODULE-openthread-lib",
+      "name": "submodule-openthread-lib",
+      "version": "v6.0",
+      "supplier": {
+        "name": "Espressif Systems (Shanghai) CO LTD"
+      },
+      "purl": "pkg:github/espressif/esp-thread-lib@43142da1e3504cf2a1a5fc5b30bfa49dc1ef26e4",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/espressif/esp-thread-lib.git@43142da1e3504cf2a1a5fc5b30bfa49dc1ef26e4"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "SUBMODULE-openthread-openthread",
+      "name": "openthread",
+      "version": "2023-07-06",
+      "supplier": {
+        "name": "Espressif Systems (Shanghai) CO LTD"
+      },
+      "publisher": "Google LLC",
+      "description": "OpenThread released by Google is an open-source implementation of the Thread networking",
+      "cpe": "cpe:2.3:o:google:openthread:2023-07-06:*:*:*:*:*:*:*",
+      "purl": "pkg:github/espressif/openthread@03933d9b76cb7075cc29a6648b42b217971f82a5",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/espressif/openthread.git@03933d9b76cb7075cc29a6648b42b217971f82a5"
+        },
+        {
+          "type": "distribution",
+          "url": "https://github.com/espressif/openthread"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "SUBMODULE-openthread-openthread-third-party-mbedtls-repo",
+      "name": "submodule-openthread-openthread-third_party/mbedtls/repo",
+      "version": "v6.0",
+      "supplier": {
+        "name": "Espressif Systems (Shanghai) CO LTD"
+      },
+      "purl": "pkg:github/Mbed-TLS/mbedtls@e185d7fd85499c8ce5ca2a54f5cf8fe7dbe3f8df",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/Mbed-TLS/mbedtls.git@e185d7fd85499c8ce5ca2a54f5cf8fe7dbe3f8df"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "SUBMODULE-openthread-openthread-third-party-mbedtls-repo-framework",
+      "name": "submodule-openthread-openthread-third_party/mbedtls/repo-framework",
+      "version": "v6.0",
+      "supplier": {
+        "name": "Espressif Systems (Shanghai) CO LTD"
+      },
+      "purl": "pkg:github/Mbed-TLS/mbedtls-framework@457996474728cb8e968ed21953b72f74d2f536b2",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/Mbed-TLS/mbedtls-framework@457996474728cb8e968ed21953b72f74d2f536b2"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "COMPONENT-ozanoner--devops-easy-connect",
+      "name": "component-ozanoner__devops_easy_connect",
+      "version": "1.0.0",
+      "supplier": {
+        "name": "Ozan Oner"
+      },
+      "description": "ESP-IDF component for easy Wi-Fi initialization and connection handling.",
+      "licenses": [
+        {
+          "expression": "MIT",
+          "acknowledgement": "declared"
+        }
+      ],
+      "purl": "pkg:github/ozanoner/devops_easy_connect@1.0.0",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/ozanoner/devops_easy_connect.git"
+        },
+        {
+          "type": "distribution",
+          "url": "https://github.com/ozanoner/devops_easy_connect"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "COMPONENT-partition-table",
+      "name": "component-partition_table",
+      "version": "v6.0",
+      "supplier": {
+        "name": "Espressif Systems (Shanghai) CO LTD"
+      },
+      "purl": "pkg:github/espressif/esp-idf@662a3be354759d9487bf4b1a629fadb766cb1800#components/partition_table",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/espressif/esp-idf.git@662a3be354759d9487bf4b1a629fadb766cb1800#components/partition_table"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "COMPONENT-perfmon",
+      "name": "component-perfmon",
+      "version": "v6.0",
+      "supplier": {
+        "name": "Espressif Systems (Shanghai) CO LTD"
+      },
+      "purl": "pkg:github/espressif/esp-idf@662a3be354759d9487bf4b1a629fadb766cb1800#components/perfmon",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/espressif/esp-idf.git@662a3be354759d9487bf4b1a629fadb766cb1800#components/perfmon"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "COMPONENT-protobuf-c",
+      "name": "component-protobuf-c",
+      "version": "v6.0",
+      "supplier": {
+        "name": "Espressif Systems (Shanghai) CO LTD"
+      },
+      "purl": "pkg:github/espressif/esp-idf@662a3be354759d9487bf4b1a629fadb766cb1800#components/protobuf-c",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/espressif/esp-idf.git@662a3be354759d9487bf4b1a629fadb766cb1800#components/protobuf-c"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "SUBMODULE-protobuf-c-protobuf-c",
+      "name": "protobuf-c",
+      "version": "1.4.1",
+      "supplier": {
+        "name": "protobuf-c community <https://groups.google.com/g/protobuf-c>"
+      },
+      "description": "Protocol Buffers implementation in C",
+      "cpe": "cpe:2.3:a:protobuf-c_project:protobuf-c:1.4.1:*:*:*:*:*:*:*",
+      "purl": "pkg:github/protobuf-c/protobuf-c@abc67a11c6db271bedbb9f58be85d6f4e2ea8389",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/protobuf-c/protobuf-c.git@abc67a11c6db271bedbb9f58be85d6f4e2ea8389"
+        },
+        {
+          "type": "distribution",
+          "url": "https://github.com/protobuf-c/protobuf-c"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "COMPONENT-protocomm",
+      "name": "component-protocomm",
+      "version": "v6.0",
+      "supplier": {
+        "name": "Espressif Systems (Shanghai) CO LTD"
+      },
+      "purl": "pkg:github/espressif/esp-idf@662a3be354759d9487bf4b1a629fadb766cb1800#components/protocomm",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/espressif/esp-idf.git@662a3be354759d9487bf4b1a629fadb766cb1800#components/protocomm"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "COMPONENT-pthread",
+      "name": "component-pthread",
+      "version": "v6.0",
+      "supplier": {
+        "name": "Espressif Systems (Shanghai) CO LTD"
+      },
+      "purl": "pkg:github/espressif/esp-idf@662a3be354759d9487bf4b1a629fadb766cb1800#components/pthread",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/espressif/esp-idf.git@662a3be354759d9487bf4b1a629fadb766cb1800#components/pthread"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "COMPONENT-rt",
+      "name": "FreeRTOS-Plus-POSIX",
+      "version": "1.0.0",
+      "supplier": {
+        "name": "Espressif Systems (Shanghai) CO LTD"
+      },
+      "publisher": "Amazon Web Services",
+      "description": "Portable Operating System Interface for FreeRTOS",
+      "purl": "pkg:github/espressif/esp-idf@662a3be354759d9487bf4b1a629fadb766cb1800#components/rt",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/espressif/esp-idf.git@662a3be354759d9487bf4b1a629fadb766cb1800#components/rt"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "COMPONENT-sdmmc",
+      "name": "component-sdmmc",
+      "version": "v6.0",
+      "supplier": {
+        "name": "Espressif Systems (Shanghai) CO LTD"
+      },
+      "purl": "pkg:github/espressif/esp-idf@662a3be354759d9487bf4b1a629fadb766cb1800#components/sdmmc",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/espressif/esp-idf.git@662a3be354759d9487bf4b1a629fadb766cb1800#components/sdmmc"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "COMPONENT-soc",
+      "name": "component-soc",
+      "version": "v6.0",
+      "supplier": {
+        "name": "Espressif Systems (Shanghai) CO LTD"
+      },
+      "purl": "pkg:github/espressif/esp-idf@662a3be354759d9487bf4b1a629fadb766cb1800#components/soc",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/espressif/esp-idf.git@662a3be354759d9487bf4b1a629fadb766cb1800#components/soc"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "COMPONENT-spi-flash",
+      "name": "component-spi_flash",
+      "version": "v6.0",
+      "supplier": {
+        "name": "Espressif Systems (Shanghai) CO LTD"
+      },
+      "purl": "pkg:github/espressif/esp-idf@662a3be354759d9487bf4b1a629fadb766cb1800#components/spi_flash",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/espressif/esp-idf.git@662a3be354759d9487bf4b1a629fadb766cb1800#components/spi_flash"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "COMPONENT-spiffs",
+      "name": "component-spiffs",
+      "version": "v6.0",
+      "supplier": {
+        "name": "Espressif Systems (Shanghai) CO LTD"
+      },
+      "purl": "pkg:github/espressif/esp-idf@662a3be354759d9487bf4b1a629fadb766cb1800#components/spiffs",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/espressif/esp-idf.git@662a3be354759d9487bf4b1a629fadb766cb1800#components/spiffs"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "SUBMODULE-spiffs-spiffs",
+      "name": "submodule-spiffs-spiffs",
+      "version": "0.2-255-g0dbb3f71c5f6",
+      "supplier": {
+        "name": "Peter Andersson"
+      },
+      "description": "Wear-leveled SPI flash file system for embedded devices",
+      "purl": "pkg:github/pellepl/spiffs@0dbb3f71c5f6fae3747a9d935372773762baf852",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/pellepl/spiffs.git@0dbb3f71c5f6fae3747a9d935372773762baf852"
+        },
+        {
+          "type": "distribution",
+          "url": "https://github.com/pellepl/spiffs"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "COMPONENT-spotflow--device-sdk",
+      "name": "spotflow",
+      "description": "This is a component that makes life easy by uploading the logs to cloud.",
+      "licenses": [
+        {
+          "expression": "BUSL-1.1",
+          "acknowledgement": "declared"
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/spotflow-io/device-sdk.git"
+        },
+        {
+          "type": "distribution",
+          "url": "https://spotflow.io"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "COMPONENT-tcp-transport",
+      "name": "component-tcp_transport",
+      "version": "v6.0",
+      "supplier": {
+        "name": "Espressif Systems (Shanghai) CO LTD"
+      },
+      "purl": "pkg:github/espressif/esp-idf@662a3be354759d9487bf4b1a629fadb766cb1800#components/tcp_transport",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/espressif/esp-idf.git@662a3be354759d9487bf4b1a629fadb766cb1800#components/tcp_transport"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "COMPONENT-ulp",
+      "name": "component-ulp",
+      "version": "v6.0",
+      "supplier": {
+        "name": "Espressif Systems (Shanghai) CO LTD"
+      },
+      "purl": "pkg:github/espressif/esp-idf@662a3be354759d9487bf4b1a629fadb766cb1800#components/ulp",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/espressif/esp-idf.git@662a3be354759d9487bf4b1a629fadb766cb1800#components/ulp"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "COMPONENT-unity",
+      "name": "component-unity",
+      "version": "v6.0",
+      "supplier": {
+        "name": "Espressif Systems (Shanghai) CO LTD"
+      },
+      "purl": "pkg:github/espressif/esp-idf@662a3be354759d9487bf4b1a629fadb766cb1800#components/unity",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/espressif/esp-idf.git@662a3be354759d9487bf4b1a629fadb766cb1800#components/unity"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "SUBMODULE-unity-unity",
+      "name": "submodule-unity-unity",
+      "version": "v2.6.0-RC1",
+      "supplier": {
+        "name": "ThrowTheSwitch community <http://www.throwtheswitch.org>"
+      },
+      "description": "Simple Unit Testing for C",
+      "purl": "pkg:github/ThrowTheSwitch/Unity@bf560290f6020737eafaa8b5cbd2177c3956c03f",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/ThrowTheSwitch/Unity.git@bf560290f6020737eafaa8b5cbd2177c3956c03f"
+        },
+        {
+          "type": "distribution",
+          "url": "https://github.com/ThrowTheSwitch/Unity"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "COMPONENT-vfs",
+      "name": "component-vfs",
+      "version": "v6.0",
+      "supplier": {
+        "name": "Espressif Systems (Shanghai) CO LTD"
+      },
+      "purl": "pkg:github/espressif/esp-idf@662a3be354759d9487bf4b1a629fadb766cb1800#components/vfs",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/espressif/esp-idf.git@662a3be354759d9487bf4b1a629fadb766cb1800#components/vfs"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "COMPONENT-wear-levelling",
+      "name": "component-wear_levelling",
+      "version": "v6.0",
+      "supplier": {
+        "name": "Espressif Systems (Shanghai) CO LTD"
+      },
+      "purl": "pkg:github/espressif/esp-idf@662a3be354759d9487bf4b1a629fadb766cb1800#components/wear_levelling",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/espressif/esp-idf.git@662a3be354759d9487bf4b1a629fadb766cb1800#components/wear_levelling"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "COMPONENT-wpa-supplicant",
+      "name": "wpa_supplicant",
+      "version": "2.10",
+      "supplier": {
+        "name": "Espressif Systems (Shanghai) CO LTD"
+      },
+      "publisher": "Jouni Malinen",
+      "description": "Espressif fork of wpa_supplicant - an open-source WPA/WPA2/WPA3/IEEE 802.1X Supplicant.",
+      "cpe": "cpe:2.3:a:w1.fi:wpa_supplicant:2.10:*:*:*:*:*:*:*",
+      "purl": "pkg:github/espressif/esp-idf@662a3be354759d9487bf4b1a629fadb766cb1800#components/wpa_supplicant",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/espressif/esp-idf.git@662a3be354759d9487bf4b1a629fadb766cb1800#components/wpa_supplicant"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "COMPONENT-xtensa",
+      "name": "component-xtensa",
+      "version": "v6.0",
+      "supplier": {
+        "name": "Espressif Systems (Shanghai) CO LTD"
+      },
+      "purl": "pkg:github/espressif/esp-idf@662a3be354759d9487bf4b1a629fadb766cb1800#components/xtensa",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/espressif/esp-idf.git@662a3be354759d9487bf4b1a629fadb766cb1800#components/xtensa"
+        }
+      ]
+    }
+  ],
+  "dependencies": [
+    {
+      "ref": "PROJECT-button-app",
+      "dependsOn": [
+        "FRAMEWORK-esp-idf",
+        "TOOLCHAIN-xtensa-esp-elf",
+        "COMPONENT-cxx",
+        "COMPONENT-esp-driver-spi",
+        "COMPONENT-esp-stdio",
+        "COMPONENT-main",
+        "COMPONENT-xtensa"
+      ]
+    },
+    {
+      "ref": "COMPONENT-app-trace",
+      "dependsOn": [
+        "COMPONENT-esp-driver-uart",
+        "COMPONENT-esp-timer"
+      ]
+    },
+    {
+      "ref": "COMPONENT-app-update",
+      "dependsOn": [
+        "COMPONENT-bootloader-support",
+        "COMPONENT-efuse",
+        "COMPONENT-esp-app-format",
+        "COMPONENT-esp-partition",
+        "COMPONENT-spi-flash"
+      ]
+    },
+    {
+      "ref": "COMPONENT-bootloader",
+      "dependsOn": [
+        "SUBMODULE-bootloader-subproject-components-micro-ecc-micro-ecc"
+      ]
+    },
+    {
+      "ref": "COMPONENT-bootloader-support",
+      "dependsOn": [
+        "COMPONENT-efuse",
+        "COMPONENT-esp-app-format",
+        "COMPONENT-esp-hal-clock",
+        "COMPONENT-esp-hal-gpio",
+        "COMPONENT-esp-hal-uart",
+        "COMPONENT-esp-hal-wdt",
+        "COMPONENT-heap",
+        "COMPONENT-mbedtls",
+        "COMPONENT-soc",
+        "COMPONENT-spi-flash"
+      ]
+    },
+    {
+      "ref": "COMPONENT-bt",
+      "dependsOn": [
+        "SUBMODULE-bt-controller-lib-esp32",
+        "SUBMODULE-bt-controller-lib-esp32c2-esp32c2-bt-lib",
+        "SUBMODULE-bt-controller-lib-esp32c3-family",
+        "SUBMODULE-bt-controller-lib-esp32c5-esp32c5-bt-lib",
+        "SUBMODULE-bt-controller-lib-esp32c6-esp32c6-bt-lib",
+        "SUBMODULE-bt-controller-lib-esp32h2-esp32h2-bt-lib",
+        "SUBMODULE-bt-esp-ble-mesh-lib-lib",
+        "SUBMODULE-bt-host-nimble-nimble",
+        "COMPONENT-esp-coex",
+        "COMPONENT-esp-driver-gpio",
+        "COMPONENT-esp-driver-spi",
+        "COMPONENT-esp-driver-uart",
+        "COMPONENT-esp-phy",
+        "COMPONENT-esp-ringbuf",
+        "COMPONENT-esp-security",
+        "COMPONENT-esp-timer",
+        "COMPONENT-esp-wifi",
+        "COMPONENT-mbedtls",
+        "COMPONENT-nvs-flash",
+        "COMPONENT-soc",
+        "COMPONENT-vfs"
+      ]
+    },
+    {
+      "ref": "COMPONENT-cmock",
+      "dependsOn": [
+        "SUBMODULE-cmock-CMock"
+      ]
+    },
+    {
+      "ref": "SUBMODULE-cmock-CMock",
+      "dependsOn": [
+        "SUBMODULE-cmock-CMock-vendor-c-exception",
+        "SUBMODULE-cmock-CMock-vendor-unity"
+      ]
+    },
+    {
+      "ref": "COMPONENT-console",
+      "dependsOn": [
+        "SUBPACKAGE-console-argtable3",
+        "COMPONENT-esp-driver-uart",
+        "COMPONENT-esp-stdio",
+        "COMPONENT-vfs"
+      ]
+    },
+    {
+      "ref": "COMPONENT-cxx",
+      "dependsOn": [
+        "COMPONENT-esp-system",
+        "COMPONENT-pthread"
+      ]
+    },
+    {
+      "ref": "COMPONENT-driver",
+      "dependsOn": [
+        "COMPONENT-esp-driver-gpio",
+        "COMPONENT-esp-hal-touch-sens",
+        "COMPONENT-esp-mm",
+        "COMPONENT-esp-ringbuf",
+        "COMPONENT-esp-timer"
+      ]
+    },
+    {
+      "ref": "COMPONENT-efuse",
+      "dependsOn": [
+        "COMPONENT-bootloader-support",
+        "COMPONENT-esp-app-format",
+        "COMPONENT-esp-hal-security",
+        "COMPONENT-esp-partition",
+        "COMPONENT-esp-system",
+        "COMPONENT-soc",
+        "COMPONENT-spi-flash"
+      ]
+    },
+    {
+      "ref": "COMPONENT-esp-tls",
+      "dependsOn": [
+        "COMPONENT-esp-timer",
+        "COMPONENT-http-parser",
+        "COMPONENT-lwip",
+        "COMPONENT-mbedtls"
+      ]
+    },
+    {
+      "ref": "COMPONENT-esp-adc",
+      "dependsOn": [
+        "COMPONENT-efuse",
+        "COMPONENT-esp-driver-gpio",
+        "COMPONENT-esp-mm",
+        "COMPONENT-esp-ringbuf"
+      ]
+    },
+    {
+      "ref": "COMPONENT-esp-coex",
+      "dependsOn": [
+        "SUBMODULE-esp-coex-lib",
+        "COMPONENT-esp-driver-gpio",
+        "COMPONENT-esp-timer"
+      ]
+    },
+    {
+      "ref": "COMPONENT-esp-driver-ana-cmpr",
+      "dependsOn": [
+        "COMPONENT-esp-driver-gpio"
+      ]
+    },
+    {
+      "ref": "COMPONENT-esp-driver-bitscrambler",
+      "dependsOn": [
+        "COMPONENT-esp-mm"
+      ]
+    },
+    {
+      "ref": "COMPONENT-esp-driver-cam",
+      "dependsOn": [
+        "COMPONENT-esp-driver-gpio",
+        "COMPONENT-esp-mm"
+      ]
+    },
+    {
+      "ref": "COMPONENT-esp-driver-dac",
+      "dependsOn": [
+        "COMPONENT-esp-driver-gpio",
+        "COMPONENT-esp-hal-clock"
+      ]
+    },
+    {
+      "ref": "COMPONENT-esp-driver-dma",
+      "dependsOn": [
+        "COMPONENT-bootloader-support",
+        "COMPONENT-esp-mm"
+      ]
+    },
+    {
+      "ref": "COMPONENT-esp-driver-gpio",
+      "dependsOn": [
+        "COMPONENT-esp-hal-gpio"
+      ]
+    },
+    {
+      "ref": "COMPONENT-esp-driver-i2c",
+      "dependsOn": [
+        "COMPONENT-esp-driver-gpio",
+        "COMPONENT-esp-ringbuf"
+      ]
+    },
+    {
+      "ref": "COMPONENT-esp-driver-i2s",
+      "dependsOn": [
+        "COMPONENT-esp-driver-gpio",
+        "COMPONENT-esp-hal-clock",
+        "COMPONENT-esp-mm"
+      ]
+    },
+    {
+      "ref": "COMPONENT-esp-driver-i3c",
+      "dependsOn": [
+        "COMPONENT-esp-driver-gpio",
+        "COMPONENT-esp-mm"
+      ]
+    },
+    {
+      "ref": "COMPONENT-esp-driver-isp",
+      "dependsOn": [
+        "COMPONENT-esp-driver-gpio",
+        "COMPONENT-esp-mm"
+      ]
+    },
+    {
+      "ref": "COMPONENT-esp-driver-jpeg",
+      "dependsOn": [
+        "COMPONENT-esp-mm"
+      ]
+    },
+    {
+      "ref": "COMPONENT-esp-driver-ledc",
+      "dependsOn": [
+        "COMPONENT-esp-driver-gpio"
+      ]
+    },
+    {
+      "ref": "COMPONENT-esp-driver-mcpwm",
+      "dependsOn": [
+        "COMPONENT-esp-driver-gpio"
+      ]
+    },
+    {
+      "ref": "COMPONENT-esp-driver-parlio",
+      "dependsOn": [
+        "COMPONENT-esp-driver-gpio",
+        "COMPONENT-esp-mm"
+      ]
+    },
+    {
+      "ref": "COMPONENT-esp-driver-pcnt",
+      "dependsOn": [
+        "COMPONENT-esp-driver-gpio"
+      ]
+    },
+    {
+      "ref": "COMPONENT-esp-driver-ppa",
+      "dependsOn": [
+        "COMPONENT-esp-mm"
+      ]
+    },
+    {
+      "ref": "COMPONENT-esp-driver-rmt",
+      "dependsOn": [
+        "COMPONENT-esp-driver-gpio",
+        "COMPONENT-esp-mm"
+      ]
+    },
+    {
+      "ref": "COMPONENT-esp-driver-sdio",
+      "dependsOn": [
+        "COMPONENT-esp-driver-gpio",
+        "COMPONENT-esp-ringbuf"
+      ]
+    },
+    {
+      "ref": "COMPONENT-esp-driver-sdm",
+      "dependsOn": [
+        "COMPONENT-esp-driver-gpio",
+        "COMPONENT-esp-hal-gpio"
+      ]
+    },
+    {
+      "ref": "COMPONENT-esp-driver-sdmmc",
+      "dependsOn": [
+        "COMPONENT-esp-driver-gpio",
+        "COMPONENT-esp-mm",
+        "COMPONENT-esp-timer"
+      ]
+    },
+    {
+      "ref": "COMPONENT-esp-driver-sdspi",
+      "dependsOn": [
+        "COMPONENT-esp-driver-gpio",
+        "COMPONENT-esp-driver-spi",
+        "COMPONENT-esp-mm",
+        "COMPONENT-esp-timer"
+      ]
+    },
+    {
+      "ref": "COMPONENT-esp-driver-spi",
+      "dependsOn": [
+        "COMPONENT-esp-driver-gpio",
+        "COMPONENT-esp-hal-gpspi",
+        "COMPONENT-esp-mm",
+        "COMPONENT-esp-timer",
+        "COMPONENT-spi-flash"
+      ]
+    },
+    {
+      "ref": "COMPONENT-esp-driver-touch-sens",
+      "dependsOn": [
+        "COMPONENT-esp-driver-gpio",
+        "COMPONENT-esp-hal-touch-sens",
+        "COMPONENT-esp-timer"
+      ]
+    },
+    {
+      "ref": "COMPONENT-esp-driver-tsens",
+      "dependsOn": [
+        "COMPONENT-efuse"
+      ]
+    },
+    {
+      "ref": "COMPONENT-esp-driver-twai",
+      "dependsOn": [
+        "COMPONENT-esp-driver-gpio",
+        "COMPONENT-esp-timer"
+      ]
+    },
+    {
+      "ref": "COMPONENT-esp-driver-uart",
+      "dependsOn": [
+        "COMPONENT-esp-driver-gpio",
+        "COMPONENT-esp-hal-uart",
+        "COMPONENT-esp-mm",
+        "COMPONENT-esp-ringbuf"
+      ]
+    },
+    {
+      "ref": "COMPONENT-esp-driver-usb-serial-jtag",
+      "dependsOn": [
+        "COMPONENT-esp-driver-gpio",
+        "COMPONENT-esp-ringbuf",
+        "COMPONENT-esp-timer"
+      ]
+    },
+    {
+      "ref": "COMPONENT-esp-eth",
+      "dependsOn": [
+        "COMPONENT-esp-driver-gpio",
+        "COMPONENT-esp-driver-spi",
+        "COMPONENT-esp-event",
+        "COMPONENT-esp-hal-clock",
+        "COMPONENT-esp-timer",
+        "COMPONENT-log"
+      ]
+    },
+    {
+      "ref": "COMPONENT-esp-event",
+      "dependsOn": [
+        "COMPONENT-esp-common",
+        "COMPONENT-esp-timer",
+        "COMPONENT-freertos",
+        "COMPONENT-log"
+      ]
+    },
+    {
+      "ref": "COMPONENT-esp-gdbstub",
+      "dependsOn": [
+        "COMPONENT-esp-hal-uart",
+        "COMPONENT-esp-hal-wdt",
+        "COMPONENT-freertos"
+      ]
+    },
+    {
+      "ref": "COMPONENT-esp-hal-ana-cmpr",
+      "dependsOn": [
+        "COMPONENT-hal",
+        "COMPONENT-soc"
+      ]
+    },
+    {
+      "ref": "COMPONENT-esp-hal-ana-conv",
+      "dependsOn": [
+        "COMPONENT-hal",
+        "COMPONENT-soc"
+      ]
+    },
+    {
+      "ref": "COMPONENT-esp-hal-cam",
+      "dependsOn": [
+        "COMPONENT-hal",
+        "COMPONENT-soc"
+      ]
+    },
+    {
+      "ref": "COMPONENT-esp-hal-clock",
+      "dependsOn": [
+        "COMPONENT-hal",
+        "COMPONENT-soc"
+      ]
+    },
+    {
+      "ref": "COMPONENT-esp-hal-dma",
+      "dependsOn": [
+        "COMPONENT-hal",
+        "COMPONENT-soc"
+      ]
+    },
+    {
+      "ref": "COMPONENT-esp-hal-gpio",
+      "dependsOn": [
+        "COMPONENT-hal",
+        "COMPONENT-soc"
+      ]
+    },
+    {
+      "ref": "COMPONENT-esp-hal-gpspi",
+      "dependsOn": [
+        "COMPONENT-esp-hal-gpio",
+        "COMPONENT-hal",
+        "COMPONENT-soc"
+      ]
+    },
+    {
+      "ref": "COMPONENT-esp-hal-i2c",
+      "dependsOn": [
+        "COMPONENT-hal",
+        "COMPONENT-soc"
+      ]
+    },
+    {
+      "ref": "COMPONENT-esp-hal-i2s",
+      "dependsOn": [
+        "COMPONENT-hal",
+        "COMPONENT-soc"
+      ]
+    },
+    {
+      "ref": "COMPONENT-esp-hal-jpeg",
+      "dependsOn": [
+        "COMPONENT-hal",
+        "COMPONENT-soc"
+      ]
+    },
+    {
+      "ref": "COMPONENT-esp-hal-lcd",
+      "dependsOn": [
+        "COMPONENT-hal",
+        "COMPONENT-soc"
+      ]
+    },
+    {
+      "ref": "COMPONENT-esp-hal-ledc",
+      "dependsOn": [
+        "COMPONENT-hal",
+        "COMPONENT-soc"
+      ]
+    },
+    {
+      "ref": "COMPONENT-esp-hal-mcpwm",
+      "dependsOn": [
+        "COMPONENT-hal",
+        "COMPONENT-soc"
+      ]
+    },
+    {
+      "ref": "COMPONENT-esp-hal-mspi",
+      "dependsOn": [
+        "COMPONENT-esp-hal-clock",
+        "COMPONENT-esp-hal-gpio",
+        "COMPONENT-esp-hal-gpspi",
+        "COMPONENT-hal",
+        "COMPONENT-soc"
+      ]
+    },
+    {
+      "ref": "COMPONENT-esp-hal-parlio",
+      "dependsOn": [
+        "COMPONENT-hal",
+        "COMPONENT-soc"
+      ]
+    },
+    {
+      "ref": "COMPONENT-esp-hal-pcnt",
+      "dependsOn": [
+        "COMPONENT-hal",
+        "COMPONENT-soc"
+      ]
+    },
+    {
+      "ref": "COMPONENT-esp-hal-pmu",
+      "dependsOn": [
+        "COMPONENT-esp-rom",
+        "COMPONENT-hal",
+        "COMPONENT-soc"
+      ]
+    },
+    {
+      "ref": "COMPONENT-esp-hal-ppa",
+      "dependsOn": [
+        "COMPONENT-hal",
+        "COMPONENT-soc"
+      ]
+    },
+    {
+      "ref": "COMPONENT-esp-hal-rmt",
+      "dependsOn": [
+        "COMPONENT-hal",
+        "COMPONENT-soc"
+      ]
+    },
+    {
+      "ref": "COMPONENT-esp-hal-rtc-timer",
+      "dependsOn": [
+        "COMPONENT-esp-rom",
+        "COMPONENT-hal",
+        "COMPONENT-soc"
+      ]
+    },
+    {
+      "ref": "COMPONENT-esp-hal-security",
+      "dependsOn": [
+        "COMPONENT-hal",
+        "COMPONENT-soc"
+      ]
+    },
+    {
+      "ref": "COMPONENT-esp-hal-timg",
+      "dependsOn": [
+        "COMPONENT-hal",
+        "COMPONENT-soc"
+      ]
+    },
+    {
+      "ref": "COMPONENT-esp-hal-touch-sens",
+      "dependsOn": [
+        "COMPONENT-hal",
+        "COMPONENT-soc"
+      ]
+    },
+    {
+      "ref": "COMPONENT-esp-hal-twai",
+      "dependsOn": [
+        "COMPONENT-hal",
+        "COMPONENT-soc"
+      ]
+    },
+    {
+      "ref": "COMPONENT-esp-hal-uart",
+      "dependsOn": [
+        "COMPONENT-hal",
+        "COMPONENT-soc"
+      ]
+    },
+    {
+      "ref": "COMPONENT-esp-hal-usb",
+      "dependsOn": [
+        "COMPONENT-hal",
+        "COMPONENT-soc"
+      ]
+    },
+    {
+      "ref": "COMPONENT-esp-hal-wdt",
+      "dependsOn": [
+        "COMPONENT-esp-rom",
+        "COMPONENT-hal",
+        "COMPONENT-soc"
+      ]
+    },
+    {
+      "ref": "COMPONENT-esp-hid",
+      "dependsOn": [
+        "COMPONENT-esp-event"
+      ]
+    },
+    {
+      "ref": "COMPONENT-esp-http-client",
+      "dependsOn": [
+        "COMPONENT-esp-event",
+        "COMPONENT-http-parser",
+        "COMPONENT-lwip",
+        "COMPONENT-tcp-transport"
+      ]
+    },
+    {
+      "ref": "COMPONENT-esp-http-server",
+      "dependsOn": [
+        "COMPONENT-esp-event",
+        "COMPONENT-esp-timer",
+        "COMPONENT-http-parser",
+        "COMPONENT-lwip",
+        "COMPONENT-mbedtls"
+      ]
+    },
+    {
+      "ref": "COMPONENT-esp-https-ota",
+      "dependsOn": [
+        "COMPONENT-app-update",
+        "COMPONENT-bootloader-support",
+        "COMPONENT-esp-app-format",
+        "COMPONENT-esp-event",
+        "COMPONENT-esp-partition",
+        "COMPONENT-log"
+      ]
+    },
+    {
+      "ref": "COMPONENT-esp-https-server",
+      "dependsOn": [
+        "COMPONENT-esp-tls",
+        "COMPONENT-esp-event",
+        "COMPONENT-lwip"
+      ]
+    },
+    {
+      "ref": "COMPONENT-esp-hw-support",
+      "dependsOn": [
+        "COMPONENT-bootloader-support",
+        "COMPONENT-efuse",
+        "COMPONENT-esp-driver-gpio",
+        "COMPONENT-esp-hal-clock",
+        "COMPONENT-esp-hal-gpio",
+        "COMPONENT-esp-hal-mspi",
+        "COMPONENT-esp-hal-security",
+        "COMPONENT-esp-hal-touch-sens",
+        "COMPONENT-esp-hal-uart",
+        "COMPONENT-esp-hal-wdt",
+        "COMPONENT-esp-mm",
+        "COMPONENT-esp-timer",
+        "COMPONENT-spi-flash"
+      ]
+    },
+    {
+      "ref": "COMPONENT-esp-lcd",
+      "dependsOn": [
+        "COMPONENT-esp-driver-gpio",
+        "COMPONENT-esp-driver-spi",
+        "COMPONENT-esp-mm"
+      ]
+    },
+    {
+      "ref": "COMPONENT-esp-libc",
+      "dependsOn": [
+        "VIRTPACKAGE-esp-libc-sbom-picolibc.yml",
+        "COMPONENT-soc",
+        "COMPONENT-spi-flash"
+      ]
+    },
+    {
+      "ref": "COMPONENT-esp-local-ctrl",
+      "dependsOn": [
+        "COMPONENT-esp-netif"
+      ]
+    },
+    {
+      "ref": "COMPONENT-esp-mm",
+      "dependsOn": [
+        "COMPONENT-heap",
+        "COMPONENT-spi-flash"
+      ]
+    },
+    {
+      "ref": "COMPONENT-esp-netif",
+      "dependsOn": [
+        "COMPONENT-esp-event"
+      ]
+    },
+    {
+      "ref": "COMPONENT-esp-netif-stack",
+      "dependsOn": [
+        "COMPONENT-lwip"
+      ]
+    },
+    {
+      "ref": "COMPONENT-esp-partition",
+      "dependsOn": [
+        "COMPONENT-app-update",
+        "COMPONENT-bootloader-support",
+        "COMPONENT-esp-system",
+        "COMPONENT-spi-flash"
+      ]
+    },
+    {
+      "ref": "COMPONENT-esp-phy",
+      "dependsOn": [
+        "SUBMODULE-esp-phy-lib",
+        "COMPONENT-efuse",
+        "COMPONENT-esp-driver-gpio",
+        "COMPONENT-esp-timer",
+        "COMPONENT-esp-wifi",
+        "COMPONENT-nvs-flash"
+      ]
+    },
+    {
+      "ref": "COMPONENT-esp-pm",
+      "dependsOn": [
+        "COMPONENT-esp-driver-gpio",
+        "COMPONENT-esp-hal-uart",
+        "COMPONENT-esp-system",
+        "COMPONENT-esp-timer"
+      ]
+    },
+    {
+      "ref": "COMPONENT-esp-psram",
+      "dependsOn": [
+        "COMPONENT-bootloader-support",
+        "COMPONENT-esp-driver-gpio",
+        "COMPONENT-esp-hal-gpio",
+        "COMPONENT-esp-hal-mspi",
+        "COMPONENT-esp-mm",
+        "COMPONENT-heap",
+        "COMPONENT-spi-flash"
+      ]
+    },
+    {
+      "ref": "COMPONENT-esp-rom",
+      "dependsOn": [
+        "COMPONENT-esp-hal-uart",
+        "COMPONENT-hal",
+        "COMPONENT-soc"
+      ]
+    },
+    {
+      "ref": "COMPONENT-esp-security",
+      "dependsOn": [
+        "COMPONENT-efuse",
+        "COMPONENT-esp-hal-security",
+        "COMPONENT-esp-hw-support",
+        "COMPONENT-esp-system",
+        "COMPONENT-esp-timer",
+        "COMPONENT-hal"
+      ]
+    },
+    {
+      "ref": "COMPONENT-esp-system",
+      "dependsOn": [
+        "COMPONENT-bootloader-support",
+        "COMPONENT-esp-hal-clock",
+        "COMPONENT-esp-hal-mspi",
+        "COMPONENT-esp-hal-uart",
+        "COMPONENT-esp-hal-wdt",
+        "COMPONENT-esp-mm",
+        "COMPONENT-esp-timer",
+        "COMPONENT-spi-flash"
+      ]
+    },
+    {
+      "ref": "COMPONENT-esp-usb-cdc-rom-console",
+      "dependsOn": [
+        "COMPONENT-esp-timer"
+      ]
+    },
+    {
+      "ref": "COMPONENT-esp-wifi",
+      "dependsOn": [
+        "SUBMODULE-esp-wifi-lib",
+        "COMPONENT-esp-coex",
+        "COMPONENT-esp-event",
+        "COMPONENT-esp-netif",
+        "COMPONENT-esp-phy",
+        "COMPONENT-esp-timer",
+        "COMPONENT-hal",
+        "COMPONENT-lwip",
+        "COMPONENT-nvs-flash",
+        "COMPONENT-wpa-supplicant"
+      ]
+    },
+    {
+      "ref": "COMPONENT-espcoredump",
+      "dependsOn": [
+        "COMPONENT-bootloader-support",
+        "COMPONENT-esp-app-format",
+        "COMPONENT-esp-driver-gpio",
+        "COMPONENT-esp-hal-security",
+        "COMPONENT-esp-partition",
+        "COMPONENT-esp-rom",
+        "COMPONENT-esp-system",
+        "COMPONENT-mbedtls",
+        "COMPONENT-soc",
+        "COMPONENT-spi-flash"
+      ]
+    },
+    {
+      "ref": "COMPONENT-espressif--button",
+      "dependsOn": [
+        "COMPONENT-esp-driver-gpio",
+        "COMPONENT-esp-timer"
+      ]
+    },
+    {
+      "ref": "COMPONENT-espressif--cbor",
+      "dependsOn": [
+        "VIRTPACKAGE-espressif--cbor-sbom-cbor.yml"
+      ]
+    },
+    {
+      "ref": "COMPONENT-espressif--mqtt",
+      "dependsOn": [
+        "COMPONENT-esp-event",
+        "COMPONENT-esp-hw-support",
+        "COMPONENT-esp-timer",
+        "COMPONENT-heap",
+        "COMPONENT-http-parser",
+        "COMPONENT-tcp-transport"
+      ]
+    },
+    {
+      "ref": "COMPONENT-fatfs",
+      "dependsOn": [
+        "COMPONENT-esp-driver-gpio",
+        "COMPONENT-vfs"
+      ]
+    },
+    {
+      "ref": "COMPONENT-freertos",
+      "dependsOn": [
+        "SUBPACKAGE-freertos-FreeRTOS-Kernel"
+      ]
+    },
+    {
+      "ref": "COMPONENT-hal",
+      "dependsOn": [
+        "COMPONENT-esp-hal-gpio"
+      ]
+    },
+    {
+      "ref": "COMPONENT-heap",
+      "dependsOn": [
+        "SUBMODULE-heap-tlsf",
+        "COMPONENT-soc"
+      ]
+    },
+    {
+      "ref": "COMPONENT-ieee802154",
+      "dependsOn": [
+        "COMPONENT-esp-coex",
+        "COMPONENT-esp-phy",
+        "COMPONENT-esp-timer",
+        "COMPONENT-hal",
+        "COMPONENT-soc"
+      ]
+    },
+    {
+      "ref": "COMPONENT-joltwallet--littlefs",
+      "dependsOn": [
+        "COMPONENT-esp-partition",
+        "COMPONENT-spi-flash",
+        "COMPONENT-vfs"
+      ]
+    },
+    {
+      "ref": "COMPONENT-log",
+      "dependsOn": [
+        "COMPONENT-esp-hw-support",
+        "COMPONENT-hal",
+        "COMPONENT-soc"
+      ]
+    },
+    {
+      "ref": "COMPONENT-lwip",
+      "dependsOn": [
+        "SUBMODULE-lwip-lwip",
+        "COMPONENT-vfs"
+      ]
+    },
+    {
+      "ref": "COMPONENT-main",
+      "dependsOn": [
+        "COMPONENT-espressif--button",
+        "COMPONENT-joltwallet--littlefs",
+        "COMPONENT-ozanoner--devops-easy-connect",
+        "COMPONENT-spotflow--device-sdk"
+      ]
+    },
+    {
+      "ref": "COMPONENT-mbedtls",
+      "dependsOn": [
+        "SUBMODULE-mbedtls-mbedtls",
+        "COMPONENT-esp-hw-support",
+        "COMPONENT-esp-security",
+        "COMPONENT-soc"
+      ]
+    },
+    {
+      "ref": "COMPONENT-nvs-flash",
+      "dependsOn": [
+        "COMPONENT-esp-libc",
+        "COMPONENT-esp-partition",
+        "COMPONENT-nvs-sec-provider",
+        "COMPONENT-spi-flash"
+      ]
+    },
+    {
+      "ref": "COMPONENT-nvs-sec-provider",
+      "dependsOn": [
+        "COMPONENT-bootloader-support",
+        "COMPONENT-efuse",
+        "COMPONENT-esp-partition",
+        "COMPONENT-esp-security",
+        "COMPONENT-nvs-flash"
+      ]
+    },
+    {
+      "ref": "COMPONENT-openthread",
+      "dependsOn": [
+        "SUBMODULE-openthread-lib",
+        "SUBMODULE-openthread-openthread",
+        "COMPONENT-esp-coex",
+        "COMPONENT-esp-driver-gpio",
+        "COMPONENT-esp-driver-spi",
+        "COMPONENT-esp-driver-uart",
+        "COMPONENT-esp-event",
+        "COMPONENT-esp-netif",
+        "COMPONENT-esp-partition",
+        "COMPONENT-esp-timer",
+        "COMPONENT-lwip",
+        "COMPONENT-mbedtls",
+        "COMPONENT-nvs-flash"
+      ]
+    },
+    {
+      "ref": "SUBMODULE-openthread-openthread",
+      "dependsOn": [
+        "SUBMODULE-openthread-openthread-third-party-mbedtls-repo"
+      ]
+    },
+    {
+      "ref": "SUBMODULE-openthread-openthread-third-party-mbedtls-repo",
+      "dependsOn": [
+        "SUBMODULE-openthread-openthread-third-party-mbedtls-repo-framework"
+      ]
+    },
+    {
+      "ref": "COMPONENT-ozanoner--devops-easy-connect",
+      "dependsOn": [
+        "COMPONENT-esp-wifi",
+        "COMPONENT-nvs-flash"
+      ]
+    },
+    {
+      "ref": "COMPONENT-perfmon",
+      "dependsOn": [
+        "COMPONENT-xtensa"
+      ]
+    },
+    {
+      "ref": "COMPONENT-protobuf-c",
+      "dependsOn": [
+        "SUBMODULE-protobuf-c-protobuf-c"
+      ]
+    },
+    {
+      "ref": "COMPONENT-protocomm",
+      "dependsOn": [
+        "COMPONENT-esp-driver-uart",
+        "COMPONENT-mbedtls"
+      ]
+    },
+    {
+      "ref": "COMPONENT-sdmmc",
+      "dependsOn": [
+        "COMPONENT-esp-mm",
+        "COMPONENT-esp-timer",
+        "COMPONENT-soc"
+      ]
+    },
+    {
+      "ref": "COMPONENT-spi-flash",
+      "dependsOn": [
+        "COMPONENT-bootloader-support",
+        "COMPONENT-esp-driver-gpio",
+        "COMPONENT-esp-hal-gpio",
+        "COMPONENT-esp-hal-mspi",
+        "COMPONENT-esp-mm",
+        "COMPONENT-hal",
+        "COMPONENT-soc"
+      ]
+    },
+    {
+      "ref": "COMPONENT-spiffs",
+      "dependsOn": [
+        "SUBMODULE-spiffs-spiffs",
+        "COMPONENT-bootloader-support",
+        "COMPONENT-esp-partition",
+        "COMPONENT-vfs"
+      ]
+    },
+    {
+      "ref": "COMPONENT-spotflow--device-sdk",
+      "dependsOn": [
+        "COMPONENT-app-update",
+        "COMPONENT-esp-netif",
+        "COMPONENT-esp-partition",
+        "COMPONENT-espcoredump",
+        "COMPONENT-espressif--mqtt",
+        "COMPONENT-nvs-flash"
+      ]
+    },
+    {
+      "ref": "COMPONENT-tcp-transport",
+      "dependsOn": [
+        "COMPONENT-esp-tls",
+        "COMPONENT-esp-timer",
+        "COMPONENT-lwip"
+      ]
+    },
+    {
+      "ref": "COMPONENT-ulp",
+      "dependsOn": [
+        "COMPONENT-esp-driver-gpio",
+        "COMPONENT-esp-driver-uart",
+        "COMPONENT-esp-hal-clock",
+        "COMPONENT-esp-hal-gpspi",
+        "COMPONENT-esp-hal-touch-sens"
+      ]
+    },
+    {
+      "ref": "COMPONENT-unity",
+      "dependsOn": [
+        "SUBMODULE-unity-unity"
+      ]
+    },
+    {
+      "ref": "COMPONENT-vfs",
+      "dependsOn": [
+        "COMPONENT-esp-driver-uart"
+      ]
+    },
+    {
+      "ref": "COMPONENT-wear-levelling",
+      "dependsOn": [
+        "COMPONENT-esp-partition",
+        "COMPONENT-spi-flash"
+      ]
+    },
+    {
+      "ref": "COMPONENT-wpa-supplicant",
+      "dependsOn": [
+        "COMPONENT-esp-timer",
+        "COMPONENT-esp-wifi",
+        "COMPONENT-mbedtls"
+      ]
+    }
+  ],
+  "vulnerabilities": [
+    {
+      "bom-ref": "vex-FRAMEWORK-esp-idf-CVE-2025-27840",
+      "id": "CVE-2025-27840",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-27840"
+      },
+      "analysis": {
+        "state": "not_affected",
+        "justification": "requires_environment",
+        "response": [
+          "will_not_fix"
+        ],
+        "detail": "A security issue was reported concerning undocumented HCI commands in ESP32 Bluetooth controller. Espressif had earlier clarified that these vendor HCI commands are primarily used for debugging purposes and pose no real, known security threat. Technical details were shared in this https://developer.espressif.com/blog/2025/03/esp32-bluetooth-clearing-the-air/"
+      },
+      "affects": [
+        {
+          "ref": "FRAMEWORK-esp-idf"
+        }
+      ]
+    },
+    {
+      "bom-ref": "vex-SUBPACKAGE-freertos-FreeRTOS-Kernel-CVE-2026-77234",
+      "id": "CVE-2026-77234",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-77234"
+      },
+      "analysis": {
+        "state": "not_affected",
+        "justification": "code_not_present",
+        "response": [
+          "will_not_fix"
+        ],
+        "detail": "A timer command submitted by an unprivileged task is executed by the timer service task as a caller-supplied function call. Affects only MPU-enabled ports (GHSA-w3vr-pr75-5hc6). ESP-IDF ships the xtensa, riscv and linux ports only, none of which set portUSING_MPU_WRAPPERS, so the MPU wrappers and the privilege boundary they enforce are not built. Same reasoning as CVE-2024-28115, already excluded in the FreeRTOS-Kernel manifest."
+      },
+      "affects": [
+        {
+          "ref": "SUBPACKAGE-freertos-FreeRTOS-Kernel"
+        }
+      ]
+    },
+    {
+      "bom-ref": "vex-SUBPACKAGE-freertos-FreeRTOS-Kernel-CVE-2026-77237",
+      "id": "CVE-2026-77237",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-77237"
+      },
+      "analysis": {
+        "state": "not_affected",
+        "justification": "code_not_present",
+        "response": [
+          "will_not_fix"
+        ],
+        "detail": "Missing queue-set type validation in xQueueAddToSet() leading to an out-of-bounds read in privileged kernel context. Affects only MPU-enabled ports with configUSE_QUEUE_SETS=1 (GHSA-9wvc-hqvx-5wf5). ESP-IDF ships the xtensa, riscv and linux ports only, none of which set portUSING_MPU_WRAPPERS, so there is no privileged/unprivileged split for the over-read to cross."
+      },
+      "affects": [
+        {
+          "ref": "SUBPACKAGE-freertos-FreeRTOS-Kernel"
+        }
+      ]
+    },
+    {
+      "bom-ref": "vex-SUBPACKAGE-freertos-FreeRTOS-Kernel-CVE-2026-77235",
+      "id": "CVE-2026-77235",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-77235"
+      },
+      "analysis": {
+        "state": "not_affected",
+        "justification": "code_not_present",
+        "response": [
+          "will_not_fix"
+        ],
+        "detail": "Missing privilege verification in the secure context cleanup SVC handler, letting a Non-Secure task free another task's secure context (GHSA-55pf-q87x-c58c). Affects ARMv8-M ports with TrustZone and MPU only. ESP-IDF ships the xtensa, riscv and linux ports only and carries no secure_context sources, so the affected code is not present."
+      },
+      "affects": [
+        {
+          "ref": "SUBPACKAGE-freertos-FreeRTOS-Kernel"
+        }
+      ]
+    },
+    {
+      "bom-ref": "vex-SUBPACKAGE-freertos-FreeRTOS-Kernel-CVE-2026-77236",
+      "id": "CVE-2026-77236",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-77236"
+      },
+      "analysis": {
+        "state": "not_affected",
+        "justification": "code_not_present",
+        "response": [
+          "will_not_fix"
+        ],
+        "detail": "Missing minimum size validation in secure context allocation, writing the stack-overflow sentinel outside the allocated Secure-world buffer (GHSA-vq2f-9qj3-jj2m). Affects ARMv8-M ports with TrustZone only. ESP-IDF ships the xtensa, riscv and linux ports only and carries no secure_context sources, so the affected code is not present."
+      },
+      "affects": [
+        {
+          "ref": "SUBPACKAGE-freertos-FreeRTOS-Kernel"
+        }
+      ]
+    },
+    {
+      "bom-ref": "vex-SUBPACKAGE-freertos-FreeRTOS-Kernel-CVE-2024-28115",
+      "id": "CVE-2024-28115",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-28115"
+      },
+      "analysis": {
+        "state": "not_affected",
+        "response": [
+          "will_not_fix"
+        ],
+        "detail": "Affects only ARMv7-M MPU ports, and ARMv8-M ports with Memory Protected Unit (MPU) support enabled"
+      },
+      "affects": [
+        {
+          "ref": "SUBPACKAGE-freertos-FreeRTOS-Kernel"
+        }
+      ]
+    },
+    {
+      "bom-ref": "vex-SUBMODULE-lwip-lwip-CVE-2020-22283",
+      "id": "CVE-2020-22283",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2020-22283"
+      },
+      "analysis": {
+        "state": "not_affected",
+        "justification": "code_not_present",
+        "response": [
+          "will_not_fix"
+        ],
+        "detail": "ICMPv6 out-of-bounds read (savannah #58553) in icmp6_send_response_with_addrs_and_netif(). Fixed upstream by commits 489405839ae0 and 488d4ad2460c (lwIP 2.1.3/2.2.0), further hardened by 2bf8fcd7c240; all present as ancestors in the vendored esp-lwip fork. NVD's CPE has no fixed-version boundary (\"git head\"), causing the version match."
+      },
+      "affects": [
+        {
+          "ref": "SUBMODULE-lwip-lwip"
+        }
+      ]
+    },
+    {
+      "bom-ref": "vex-SUBMODULE-lwip-lwip-CVE-2026-87121",
+      "id": "CVE-2026-87121",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-87121"
+      },
+      "analysis": {
+        "state": "not_affected",
+        "justification": "code_not_present",
+        "response": [
+          "will_not_fix"
+        ],
+        "detail": "Out-of-bounds write into client->rx_buffer in mqtt_parse_incoming() of the lwIP MQTT client application (src/apps/mqtt/mqtt.c), fixed upstream by 68b2c1191886 (ICSA-26-265-01). ESP-IDF does not build src/apps/mqtt/mqtt.c. Its MQTT client is the separate ESP-MQTT component."
+      },
+      "affects": [
+        {
+          "ref": "SUBMODULE-lwip-lwip"
+        }
+      ]
+    },
+    {
+      "bom-ref": "vex-SUBMODULE-lwip-lwip-CVE-2026-15340",
+      "id": "CVE-2026-15340",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-15340"
+      },
+      "analysis": {
+        "state": "not_affected",
+        "justification": "code_not_present",
+        "response": [
+          "will_not_fix"
+        ],
+        "detail": "Overflow of tx_buf in smtp_prepare_auth_or_mail() of the lwIP SMTP client application (src/apps/smtp/smtp.c) when a server sends an AUTH line longer than SMTP_TX_BUF_LEN, fixed upstream by 614420f82c87 (ICSA-26-279-02). The advisory lists 2.2.1, but 2.1.3 and 2.2.0 have the same code. ESP-IDF does not build src/apps/smtp/smtp.c."
+      },
+      "affects": [
+        {
+          "ref": "SUBMODULE-lwip-lwip"
+        }
+      ]
+    },
+    {
+      "bom-ref": "vex-SUBMODULE-lwip-lwip-CVE-2026-91018",
+      "id": "CVE-2026-91018",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-91018"
+      },
+      "analysis": {
+        "state": "not_affected",
+        "justification": "code_not_present",
+        "response": [
+          "will_not_fix"
+        ],
+        "detail": "Double free of the input pbuf in lowpan6_input() of the lwIP 6LoWPAN netif (src/netif/lowpan6.c) when decompression of a FRAG1 fragment fails, fixed upstream by f873b6295933 (ICSA-26-265-02). ESP-IDF does not build src/netif/lowpan6.c or src/netif/lowpan6_common.c. Thread support uses the 6LoWPAN layer of OpenThread."
+      },
+      "affects": [
+        {
+          "ref": "SUBMODULE-lwip-lwip"
+        }
+      ]
+    },
+    {
+      "bom-ref": "vex-SUBMODULE-mbedtls-mbedtls-CVE-2026-34877",
+      "id": "CVE-2026-34877",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-34877"
+      },
+      "analysis": {
+        "state": "not_affected",
+        "justification": "code_not_present",
+        "response": [
+          "will_not_fix"
+        ],
+        "detail": "The session serialization API is not linked into this image: mbedtls_ssl_session_save and mbedtls_ssl_session_load are absent from button-app.elf, and TLS 1.3 is disabled in sdkconfig."
+      },
+      "affects": [
+        {
+          "ref": "SUBMODULE-mbedtls-mbedtls"
+        }
+      ]
+    },
+    {
+      "bom-ref": "vex-SUBMODULE-mbedtls-mbedtls-CVE-2025-54764",
+      "id": "CVE-2025-54764",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-54764"
+      },
+      "analysis": {
+        "state": "not_affected",
+        "response": [
+          "will_not_fix"
+        ],
+        "detail": "Fixed in 3.6.5"
+      },
+      "affects": [
+        {
+          "ref": "SUBMODULE-mbedtls-mbedtls"
+        }
+      ]
+    },
+    {
+      "bom-ref": "vex-SUBMODULE-mbedtls-mbedtls-CVE-2025-59438",
+      "id": "CVE-2025-59438",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-59438"
+      },
+      "analysis": {
+        "state": "not_affected",
+        "response": [
+          "will_not_fix"
+        ],
+        "detail": "Fixed in 3.6.5"
+      },
+      "affects": [
+        {
+          "ref": "SUBMODULE-mbedtls-mbedtls"
+        }
+      ]
+    },
+    {
+      "bom-ref": "vex-SUBMODULE-mbedtls-mbedtls-CVE-2025-52496",
+      "id": "CVE-2025-52496",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-52496"
+      },
+      "analysis": {
+        "state": "not_affected",
+        "response": [
+          "will_not_fix"
+        ],
+        "detail": "Fixed in 3.6.4"
+      },
+      "affects": [
+        {
+          "ref": "SUBMODULE-mbedtls-mbedtls"
+        }
+      ]
+    },
+    {
+      "bom-ref": "vex-SUBMODULE-mbedtls-mbedtls-CVE-2025-27810",
+      "id": "CVE-2025-27810",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-27810"
+      },
+      "analysis": {
+        "state": "not_affected",
+        "response": [
+          "will_not_fix"
+        ],
+        "detail": "Fixed in 3.6.3"
+      },
+      "affects": [
+        {
+          "ref": "SUBMODULE-mbedtls-mbedtls"
+        }
+      ]
+    },
+    {
+      "bom-ref": "vex-COMPONENT-wpa-supplicant-CVE-2023-52160",
+      "id": "CVE-2023-52160",
+      "source": {
+        "name": "NVD",
+        "url": "https://nvd.nist.gov/vuln/detail/CVE-2023-52160"
+      },
+      "analysis": {
+        "state": "not_affected",
+        "response": [
+          "will_not_fix"
+        ],
+        "detail": "The relevant fix has been patched with https://github.com/espressif/esp-idf/commit/59a62f2af65945f92d475089f9ce66fce56cc737"
+      },
+      "affects": [
+        {
+          "ref": "COMPONENT-wpa-supplicant"
+        }
+      ]
+    }
+  ]
+}
