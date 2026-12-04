@@ -8,6 +8,11 @@ workflows:
         - 'actions/checkout@v4.4.0'
         - 'actions/upload-artifact@v4.6.2'
         - 'devcontainers/ci@v0.3.1900000450'
+    '.github/workflows/release.yml':
+        - 'actions/attest-build-provenance@v2.4.0'
+        - 'actions/checkout@v4.4.0'
+        - 'actions/upload-artifact@v4.6.2'
+        - 'devcontainers/ci@v0.3.1900000450'
 dependencies:
     'actions/attest-build-provenance@1176ef556905f349f669722abf30bce1a6e16e01':
         ref: 'predicate@1.1.5'

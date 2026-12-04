@@ -1,0 +1,80 @@
+name: Release with SBOM
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  id-token: write
+  attestations: write
+
+jobs:
+  release:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4.4.0
+
+      - name: Read the version from version.txt
+        # one source for the version: the file in the tree, so the binary and
+        # the tag cannot disagree
+        run: |
+          set -euo pipefail
+          touch .env
+          test -s button-app/version.txt
+          TAG="$(cat button-app/version.txt)"
+          test -n "$TAG"
+          echo "TAG=$TAG" >> "$GITHUB_ENV"
+          if [ -n "$(git ls-remote --tags origin "refs/tags/${TAG}")" ]; then
+            echo "tag ${TAG} already exists"
+            exit 1
+          fi
+
+      - name: Build the app, create and check the SBOM
+        uses: devcontainers/ci@v0.3.1900000450
+        env:
+          GH_TOKEN: ${{ github.token }}
+        with:
+          push: never
+          env: GH_TOKEN
+          runCmd: |
+            set -e
+            gh actions-lock --verify
+            cd button-app
+            idf.py build
+            esp-idf-sbom create --rem-unused --format cyclonedx-json -o sbom.cdx.json build/project_description.json
+            esp-idf-sbom check sbom.cdx.json --format json --output-file sbom-report.json
+
+      - name: Keep the SBOM and the scan report
+        # runs even when the gate fails, so the report that failed survives the job
+        if: always()
+        uses: actions/upload-artifact@v4.6.2
+        with:
+          name: sbom-and-report
+          path: |
+            button-app/sbom.cdx.json
+            button-app/sbom-report.json
+          if-no-files-found: warn
+          overwrite: true
+
+      - name: Attest the release artifacts
+        uses: actions/attest-build-provenance@v2.4.0
+        with:
+          subject-path: |
+            button-app/build/button-app.bin
+            button-app/sbom.cdx.json
+            button-app/sbom-report.json
+
+      - name: Create the tag and the release
+        # the tag is created here, so a failing gate leaves no tag behind
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release create "$TAG" \
+            button-app/build/button-app.bin \
+            button-app/sbom.cdx.json \
+            button-app/sbom-report.json \
+            --target "$GITHUB_SHA" \
+            --title "$TAG" \
+            --generate-notes
