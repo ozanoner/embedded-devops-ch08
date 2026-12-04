@@ -65,6 +65,7 @@ jobs:
             button-app/build/button-app.bin
             button-app/sbom.cdx.json
             button-app/sbom-report.json
+            button-app/excluded_cves.yaml
 
       - name: Create the tag and the release
         # the tag is created here, so a failing gate leaves no tag behind
@@ -75,6 +76,7 @@ jobs:
             button-app/build/button-app.bin \
             button-app/sbom.cdx.json \
             button-app/sbom-report.json \
+            button-app/excluded_cves.yaml \
             --target "$GITHUB_SHA" \
             --title "$TAG" \
             --generate-notes
